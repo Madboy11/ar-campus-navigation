@@ -101,9 +101,9 @@ static func _reconstruct(graph: GraphModel, start_id: String, goal_id: String, c
 
 	for e: Dictionary in edges:
 		var k := str(e.get("kind", "walk"))
-		if k == "stair":
+		if k in ["stair", "stairs_up", "stairs_down"]:
 			uses_stairs = true
-		elif k == "elevator":
+		elif k in ["elevator", "lift"]:
 			uses_elevator = true
 
 	return {

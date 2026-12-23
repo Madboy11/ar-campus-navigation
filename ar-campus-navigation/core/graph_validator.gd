@@ -4,10 +4,46 @@ extends RefCounted
 ## Validates campus_graph.json integrity before export or import.
 
 const VALID_TYPES := [
-	"gate", "junction", "building_entrance", "corridor",
-	"stair", "elevator", "ramp", "room", "office", "amenity"
+	"gate",
+	"building_entrance",
+	"junction",
+	"turn_left",
+	"turn_right",
+	"u_turn",
+	"corridor",
+	"stairs_up",
+	"stairs_down",
+	"stair",
+	"stair_landing",
+	"lift",
+	"elevator",
+	"ramp",
+	"door",
+	"room",
+	"classroom",
+	"office",
+	"lab",
+	"washroom",
+	"water_cooler",
+	"help_desk",
+	"parking",
+	"canteen",
+	"amenity",
+	"landmark"
 ]
-const VALID_EDGE_KINDS := ["walk", "indoor_walk", "stair", "elevator", "ramp"]
+
+const VALID_EDGE_KINDS := [
+	"walk",
+	"indoor_walk",
+	"turn",
+	"stairs_up",
+	"stairs_down",
+	"stair",
+	"lift",
+	"elevator",
+	"ramp",
+	"bridge"
+]
 
 
 static func validate(graph: GraphModel, check_assets_root: String = "") -> Dictionary:
@@ -33,7 +69,7 @@ static func validate(graph: GraphModel, check_assets_root: String = "") -> Dicti
 		building_ids[bid] = true
 
 	var node_ids := {}
-	var plus_code_floors := {} # detects duplicate same-floor coordinates (warns, does NOT error for stacked floors!)
+	var plus_code_floors := {}
 	for n in d.get("nodes", []):
 		if not (n is Dictionary):
 			errors.append("node entry is not an object")
@@ -63,7 +99,6 @@ static func validate(graph: GraphModel, check_assets_root: String = "") -> Dicti
 			var key := "%s@F%d" % [pc, int(n.get("floor", 0))]
 			if plus_code_floors.has(key):
 				var prev_n: Dictionary = node_ids[plus_code_floors[key]]
-				# Only warn when two distinct searchable destinations share a Plus Code on the same floor
 				if bool(n.get("is_destination", false)) and bool(prev_n.get("is_destination", false)):
 					warnings.append("same-floor duplicate Plus Code %s on %s and %s (check if rooms are separate)" % [pc, plus_code_floors[key], nid])
 			else:
@@ -95,8 +130,14 @@ static func validate(graph: GraphModel, check_assets_root: String = "") -> Dicti
 		if not VALID_EDGE_KINDS.has(kind):
 			errors.append("edge %s->%s has invalid kind '%s'" % [a, b, kind])
 
-	# Connectivity check (BFS from first node)
-	if not node_ids.is_empty():
+	# Connectivity + isolated nodes audit
+	var isolated: Array[String] = []
+	for nid in node_ids.keys():
+		if graph.get_neighbors(str(nid)).is_empty():
+			isolated.append(str(nid))
+			warnings.append("unconnected node (0 edges): %s" % str(nid))
+
+	if node_ids.size() >= 2:
 		var all_ids := node_ids.keys()
 		var visited := {all_ids[0]: true}
 		var queue: Array[String] = [str(all_ids[0])]
@@ -109,13 +150,14 @@ static func validate(graph: GraphModel, check_assets_root: String = "") -> Dicti
 					queue.append(nbr)
 		if visited.size() < node_ids.size():
 			for nid in all_ids:
-				if not visited.has(nid):
-					warnings.append("disconnected node (unreachable from %s): %s" % [all_ids[0], nid])
+				if not visited.has(nid) and not isolated.has(str(nid)):
+					warnings.append("disconnected island node (unreachable from %s): %s" % [all_ids[0], nid])
 
 	return {
 		"ok": errors.is_empty(),
 		"errors": errors,
 		"warnings": warnings,
+		"isolated": isolated,
 		"node_count": node_ids.size(),
 		"edge_count": d.get("edges", []).size(),
 		"building_count": building_ids.size()

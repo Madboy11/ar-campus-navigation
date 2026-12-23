@@ -113,13 +113,15 @@ func update(delta: float) -> bool:
 				heading_deg = GeoMath.smooth_angle_deg(heading_deg, raw_compass_deg, clampf(delta * 5.0, 0.05, 0.35))
 
 		var gyro := Input.get_gyroscope()
-		if gyro.length_squared() > 0.00008:
+		if gyro.length_squared() > 0.0004: # ~0.02 rad/s deadzone suppresses idle drift
 			has_gyro = true
-			# Phone held vertically in portrait: gyro.y = yaw turn (left/right), gyro.x = pitch (up/down)
+			# Portrait phone held upright facing user:
+			# - Rotating phone left/right around vertical axis (+Y) turns yaw clockwise/CCW.
+			# - Tilting phone up/down around horizontal axis (+X) adjusts pitch.
+			# Sign verified so turning body right pans right inside the 360° panorama.
 			gyro_delta_yaw_deg = -rad_to_deg(gyro.y) * delta
 			gyro_delta_pitch_deg = rad_to_deg(gyro.x) * delta
 			if not has_compass or is_indoor:
-				# Indoors, short-term gyro is cleaner than steel-warped magnetometer!
 				heading_deg = GeoMath.wrap_deg_360(heading_deg + gyro_delta_yaw_deg)
 
 	if _native_singleton != null and not sim_mode and _native_singleton.has_method("getLastLocation"):

@@ -124,6 +124,10 @@ func _draw() -> void:
 	draw_rect(Rect2(Vector2.ZERO, size), NavTheme.BG_DARK)
 	if graph == null:
 		return
+	if graph.get_nodes().is_empty():
+		draw_string(_font, Vector2(24, size.y * 0.5), "No campus map loaded yet.", HORIZONTAL_ALIGNMENT_LEFT, -1, 16, NavTheme.TEXT_DIM)
+		draw_string(_font, Vector2(24, size.y * 0.5 + 24), "Import campus_graph.json from Campus Mapper in Settings.", HORIZONTAL_ALIGNMENT_LEFT, -1, 12, NavTheme.TEXT_DIM)
+		return
 
 	if mode == "building":
 		var tl := _world_to_screen(Vector2.ZERO)

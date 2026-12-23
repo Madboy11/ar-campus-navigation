@@ -190,27 +190,33 @@ func _draw() -> void:
 		var col := Color(0.32, 0.56, 0.78, 0.85)
 		match str(e.get("kind", "walk")):
 			"indoor_walk": col = Color(0.22, 0.74, 0.97, 0.9)
-			"stair": col = MapperTheme.GOOD
-			"elevator": col = Color(0.66, 0.55, 0.98)
-			"ramp": col = MapperTheme.WARN
+			"turn": col = Color(0.98, 0.55, 0.40)
+			"stairs_up", "stairs_down", "stair": col = MapperTheme.GOOD
+			"lift", "elevator": col = Color(0.66, 0.55, 0.98)
+			"ramp", "bridge": col = MapperTheme.WARN
 		draw_line(pa, pb, col, 3.0, true)
 
-	# Draw nodes
+	# Draw nodes (highlight unconnected / isolated nodes with a red warning ring!)
 	for n: Dictionary in vis:
 		var nid := str(n["id"])
 		var p := _node_screen_pos(n)
 		var is_sel := nid == selected_id
+		var is_isolated := graph.get_neighbors(nid).is_empty()
 		var col := MapperTheme.ACCENT
 		match str(n.get("node_type", "")):
 			"gate": col = MapperTheme.GOOD
-			"building_entrance": col = MapperTheme.ACCENT
-			"room", "office": col = MapperTheme.WARN
-			"stair": col = MapperTheme.GOOD
-			"elevator": col = Color(0.66, 0.55, 0.98)
+			"building_entrance", "door": col = MapperTheme.ACCENT
+			"room", "classroom", "office", "lab": col = MapperTheme.WARN
+			"stairs_up", "stairs_down", "stair", "stair_landing": col = MapperTheme.GOOD
+			"lift", "elevator": col = Color(0.66, 0.55, 0.98)
+			"turn_left", "turn_right", "u_turn": col = Color(0.98, 0.45, 0.45)
+			"washroom", "water_cooler", "help_desk", "parking", "canteen": col = Color(0.96, 0.45, 0.71)
 			"junction", "corridor": col = Color(0.58, 0.68, 0.80)
+		if is_isolated:
+			draw_arc(p, 13.0, 0.0, TAU, 20, MapperTheme.DANGER, 2.0, true)
 		if is_sel:
-			draw_circle(p, 13.0, Color(1, 1, 1, 0.28))
-			draw_arc(p, 13.0, 0.0, TAU, 24, Color.WHITE, 2.5, true)
+			draw_circle(p, 15.0, Color(1, 1, 1, 0.24))
+			draw_arc(p, 15.0, 0.0, TAU, 24, Color.WHITE, 2.5, true)
 		var r := 8.5 if bool(n.get("is_destination", false)) else 5.5
 		draw_circle(p, r, col)
 		draw_circle(p, r, Color(0.04, 0.06, 0.09), false, 1.5, true)
@@ -221,8 +227,12 @@ func _draw() -> void:
 		draw_string(_font, txt_pos + Vector2(1, 1), lbl, HORIZONTAL_ALIGNMENT_LEFT, -1, 11, Color(0, 0, 0, 0.85))
 		draw_string(_font, txt_pos, lbl, HORIZONTAL_ALIGNMENT_LEFT, -1, 11, Color.WHITE if is_sel else Color(0.88, 0.93, 0.98))
 
+	if mode != "building" and vis.is_empty():
+		draw_string(_font, Vector2(20, size.y * 0.5), "No outdoor points yet.", HORIZONTAL_ALIGNMENT_LEFT, -1, 15, MapperTheme.TEXT_DIM)
+		draw_string(_font, Vector2(20, size.y * 0.5 + 22), "Use Capture tab or enable Place Mode to tap and add points.", HORIZONTAL_ALIGNMENT_LEFT, -1, 12, MapperTheme.TEXT_DIM)
+
 	# Mode chip
-	var hint := "Tap empty space to PLACE" if place_mode else ("Tap 2nd node to LINK" if link_mode else "Drag to pan • Wheel to zoom • Tap node")
+	var hint := "Tap empty space to PLACE" if place_mode else ("Tap 2nd node to LINK" if link_mode else "Red ring = unconnected • Drag pan • Wheel zoom")
 	draw_rect(Rect2(8, 8, size.x - 16, 26), Color(0.05, 0.07, 0.11, 0.82), true)
 	draw_string(_font, Vector2(16, 26), hint, HORIZONTAL_ALIGNMENT_LEFT, -1, 12, MapperTheme.WARN if (place_mode or link_mode) else MapperTheme.TEXT_DIM)
 

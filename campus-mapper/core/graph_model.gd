@@ -24,7 +24,7 @@ static func make_empty(campus_id: String = "parul_university", campus_name: Stri
 		"schema_version": DEFAULT_SCHEMA_VERSION,
 		"campus_id": campus_id,
 		"campus_name": campus_name,
-		"data_version": 1,
+		"data_version": 3,
 		"updated_at": Time.get_datetime_string_from_system(true),
 		"origin_lat": 22.289500,
 		"origin_lon": 73.363500,
@@ -94,7 +94,7 @@ func rebuild_index() -> void:
 		if w <= 0.0:
 			w = compute_edge_distance_m(nodes_by_id[from_id], nodes_by_id[to_id], str(e.get("kind", "walk")))
 		var kind := str(e.get("kind", "walk"))
-		var default_acc := kind != "stair"
+		var default_acc := not (kind in ["stair", "stairs_up", "stairs_down"])
 		var acc := bool(e.get("accessible", default_acc))
 		var instr := str(e.get("instruction", ""))
 		var edge_entry := {
@@ -126,10 +126,10 @@ func rebuild_index() -> void:
 
 
 static func compute_edge_distance_m(a: Dictionary, b: Dictionary, kind: String = "walk") -> float:
-	if kind == "stair":
+	if kind in ["stair", "stairs_up", "stairs_down"]:
 		var df := absi(int(a.get("floor", 0)) - int(b.get("floor", 0)))
 		return maxf(6.0, float(df) * 9.0) # ~3.5m rise + landing effort
-	if kind == "elevator":
+	if kind in ["elevator", "lift"]:
 		var df := absi(int(a.get("floor", 0)) - int(b.get("floor", 0)))
 		return maxf(4.0, float(df) * 5.0)
 	if a.get("indoor_xy") is Array and b.get("indoor_xy") is Array and int(a.get("floor", 0)) == int(b.get("floor", 0)) and str(a.get("building_id", "")) == str(b.get("building_id", "")):
@@ -187,6 +187,85 @@ func get_floor_labels(building_id: String, floor_num: int) -> Array:
 	var finfo := get_floor_info(building_id, floor_num)
 	var labels: Variant = finfo.get("labels", [])
 	return labels as Array if labels is Array else []
+
+
+func building_has_360(building_id: String) -> bool:
+	if building_id.is_empty():
+		return false
+	for n: Dictionary in get_nodes():
+		if str(n.get("building_id", "")) == building_id:
+			var pf: Variant = n.get("pano_file", null)
+			if pf != null and not str(pf).is_empty():
+				return true
+	return false
+
+
+func get_isolated_nodes() -> Array:
+	var out: Array = []
+	for n: Dictionary in get_nodes():
+		var nid := str(n.get("id", ""))
+		if get_neighbors(nid).is_empty():
+			out.append(n)
+	return out
+
+
+func add_or_update_building(building: Dictionary) -> void:
+	var bid := str(building.get("id", ""))
+	if bid.is_empty():
+		return
+	var arr: Array = data.get("buildings", [])
+	for i in arr.size():
+		if str(arr[i].get("id", "")) == bid:
+			arr[i] = building
+			data["buildings"] = arr
+			rebuild_index()
+			return
+	arr.append(building)
+	data["buildings"] = arr
+	rebuild_index()
+
+
+func remove_building(building_id: String) -> void:
+	var kept: Array = []
+	for b: Dictionary in data.get("buildings", []):
+		if str(b.get("id", "")) != building_id:
+			kept.append(b)
+	data["buildings"] = kept
+	rebuild_index()
+
+
+func add_floor_to_building(bid: String, floor_num: int, label: String = "", floorplan_file: Variant = null) -> void:
+	var b := get_building(bid)
+	if b.is_empty():
+		return
+	var fl_label := label if not label.is_empty() else GeoMath.format_floor(floor_num)
+	var floors: Array = b.get("floors", [])
+	for i in floors.size():
+		if int(floors[i].get("floor", 0)) == floor_num:
+			floors[i]["label"] = fl_label
+			if floorplan_file != null:
+				floors[i]["floorplan_file"] = floorplan_file
+			b["floors"] = floors
+			add_or_update_building(b)
+			return
+	floors.append({
+		"floor": floor_num,
+		"label": fl_label,
+		"floorplan_file": floorplan_file,
+		"plan_width_m": 40.0,
+		"plan_height_m": 30.0
+	})
+	floors.sort_custom(func(x: Dictionary, y: Dictionary) -> bool: return int(x["floor"]) < int(y["floor"]))
+	b["floors"] = floors
+	add_or_update_building(b)
+
+
+func remove_edge_at_index(idx: int) -> void:
+	var arr: Array = data.get("edges", [])
+	if idx >= 0 and idx < arr.size():
+		arr.remove_at(idx)
+		data["edges"] = arr
+		rebuild_index()
 
 
 func get_destinations(query: String = "", category_filter: String = "All", building_filter: String = "All", floor_filter: Variant = null) -> Array:

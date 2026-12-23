@@ -11,6 +11,7 @@ extends Control
 signal neighbor_step_requested(neighbor_id: String, target_yaw_deg: float, is_on_route: bool)
 signal look_yaw_changed(scene_yaw_deg: float, map_heading_deg: float)
 signal reroute_requested()
+signal exit_requested()
 
 const MATCH_CONE_DEG := 65.0 # Facing within ±65° of an edge yaw locks onto that doorway/corridor
 const TILT_MOVE_RATE := 0.85 # Full stride bar in ~1.2s of forward tilt
@@ -103,6 +104,9 @@ func _build_3d_stage() -> void:
 	_mat_a = StandardMaterial3D.new()
 	_mat_a.shading_mode = BaseMaterial3D.SHADING_MODE_UNSHADED
 	_mat_a.cull_mode = BaseMaterial3D.CULL_FRONT
+	# Inside-out SphereMesh flips U horizontally — un-mirror cleanly so text reads left-to-right!
+	_mat_a.uv1_scale = Vector3(-1.0, 1.0, 1.0)
+	_mat_a.uv1_offset = Vector3(1.0, 0.0, 0.0)
 	_mat_a.albedo_color = Color.WHITE
 	_sphere_a.material_override = _mat_a
 	world_root.add_child(_sphere_a)
@@ -119,13 +123,17 @@ func _build_3d_stage() -> void:
 	_mat_b = StandardMaterial3D.new()
 	_mat_b.shading_mode = BaseMaterial3D.SHADING_MODE_UNSHADED
 	_mat_b.cull_mode = BaseMaterial3D.CULL_FRONT
+	_mat_b.uv1_scale = Vector3(-1.0, 1.0, 1.0)
+	_mat_b.uv1_offset = Vector3(1.0, 0.0, 0.0)
 	_mat_b.transparency = BaseMaterial3D.TRANSPARENCY_ALPHA
 	_mat_b.albedo_color = Color(1, 1, 1, 0)
 	_sphere_b.material_override = _mat_b
 	world_root.add_child(_sphere_b)
 
 	_cam = Camera3D.new()
-	_cam.fov = 74.0
+	# Portrait phones need KEEP_WIDTH so 360° photos aren't zoomed in 3x!
+	_cam.keep_aspect = Camera3D.KEEP_WIDTH
+	_cam.fov = 85.0
 	_cam.current = true
 	world_root.add_child(_cam)
 
@@ -139,6 +147,19 @@ func _build_minimal_hud() -> void:
 	_no_pano_lbl.set_anchors_and_offsets_preset(Control.PRESET_FULL_RECT)
 	_no_pano_lbl.add_theme_color_override("font_color", NavTheme.TEXT_DIM)
 	add_child(_no_pano_lbl)
+
+	# Exit 360° pill (top left below top bar)
+	var exit_btn := Button.new()
+	exit_btn.text = "← Exit 360°"
+	exit_btn.anchor_left = 0.0
+	exit_btn.anchor_right = 0.0
+	exit_btn.offset_left = 14
+	exit_btn.offset_right = 122
+	exit_btn.offset_top = 80
+	exit_btn.offset_bottom = 114
+	exit_btn.add_theme_stylebox_override("normal", NavTheme.make_box(NavTheme.GLASS_STRONG, NavTheme.BORDER, 14, 1, 8))
+	exit_btn.pressed.connect(func() -> void: exit_requested.emit())
+	add_child(exit_btn)
 
 	# Minimal info icon (top right below top bar) — appears only for labs with equipment specs
 	_info_btn = Button.new()
