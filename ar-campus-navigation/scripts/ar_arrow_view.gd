@@ -256,16 +256,18 @@ func _bind_back_camera_feed() -> void:
 	var is_ycbcr := (dtype == CameraFeed.FEED_YCBCR or dtype == CameraFeed.FEED_YCBCR_SEP)
 	_cam_y_tex = CameraTexture.new()
 	_cam_y_tex.camera_feed_id = _cam_feed.get_id()
+	_cam_y_tex.camera_is_active = true
 	if is_ycbcr:
-		_cam_y_tex.camera_image_type = CameraServer.FEED_Y_IMAGE
+		_cam_y_tex.which_feed = CameraServer.FEED_Y_IMAGE
 		_cam_uv_tex = CameraTexture.new()
 		_cam_uv_tex.camera_feed_id = _cam_feed.get_id()
-		_cam_uv_tex.camera_image_type = CameraServer.FEED_CBCR_IMAGE
+		_cam_uv_tex.camera_is_active = true
+		_cam_uv_tex.which_feed = CameraServer.FEED_CBCR_IMAGE
 		_cam_shader_mat.set_shader_parameter("is_ycbcr", true)
 		_cam_shader_mat.set_shader_parameter("y_tex", _cam_y_tex)
 		_cam_shader_mat.set_shader_parameter("uv_tex", _cam_uv_tex)
 	else:
-		_cam_y_tex.camera_image_type = CameraServer.FEED_RGBA_IMAGE
+		_cam_y_tex.which_feed = CameraServer.FEED_RGBA_IMAGE
 		_cam_shader_mat.set_shader_parameter("is_ycbcr", false)
 		_cam_shader_mat.set_shader_parameter("y_tex", _cam_y_tex)
 
