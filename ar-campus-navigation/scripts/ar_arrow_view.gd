@@ -251,7 +251,51 @@ func _bind_back_camera_feed() -> void:
 		chosen = feeds[0]
 
 	_cam_feed = chosen
+	var fmts := _cam_feed.get_formats()
+	var fmt_idx := _pick_best_format_index(fmts)
+	var fmt_ok := true
+	if fmt_idx >= 0:
+		fmt_ok = _cam_feed.set_format(fmt_idx, {})
+	if not _cam_feed.format_changed.is_connected(_refresh_camera_textures):
+		_cam_feed.format_changed.connect(_refresh_camera_textures)
+	if not _cam_feed.frame_changed.is_connected(_on_first_camera_frame):
+		_cam_feed.frame_changed.connect(_on_first_camera_frame)
 	_cam_feed.feed_is_active = true
+	_refresh_camera_textures()
+	if not fmt_ok:
+		camera_status += " (fmt_err)"
+
+
+func _pick_best_format_index(fmts: Array) -> int:
+	if fmts.is_empty():
+		return -1
+	var best_idx := 0
+	var best_score := 999999.0
+	for i in fmts.size():
+		if not (fmts[i] is Dictionary):
+			continue
+		var d: Dictionary = fmts[i]
+		var w := float(d.get("width", 0))
+		var h := float(d.get("height", 0))
+		if w <= 0.0 or h <= 0.0:
+			continue
+		# Target crisp 1280x720 / 1920x1080 preview without overloading budget GPUs
+		var score := absf(w - 1280.0) + absf(h - 720.0)
+		if score < best_score:
+			best_score = score
+			best_idx = i
+	return best_idx
+
+
+func _on_first_camera_frame() -> void:
+	if _cam_feed != null and _cam_feed.frame_changed.is_connected(_on_first_camera_frame):
+		_cam_feed.frame_changed.disconnect(_on_first_camera_frame)
+	_refresh_camera_textures()
+
+
+func _refresh_camera_textures() -> void:
+	if _cam_feed == null:
+		return
 	var dtype := _cam_feed.get_datatype()
 	var is_ycbcr := (dtype == CameraFeed.FEED_YCBCR or dtype == CameraFeed.FEED_YCBCR_SEP)
 	_cam_y_tex = CameraTexture.new()
@@ -274,7 +318,7 @@ func _bind_back_camera_feed() -> void:
 	_cam_shader_mat.set_shader_parameter("rot_steps", _cam_rot_steps)
 	_cam_shader_mat.set_shader_parameter("swap_uv", _cam_swap_uv)
 	_cam_rect.visible = true
-	camera_status = "OK (%s, dt=%d)" % [_cam_feed.get_name(), dtype]
+	camera_status = "OK (%s | dt=%d | fmts=%d)" % [_cam_feed.get_name(), dtype, _cam_feed.get_formats().size()]
 
 
 func cycle_camera_rotation() -> void:
