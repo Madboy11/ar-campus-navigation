@@ -627,6 +627,23 @@ func _build_export_tab(parent: Control) -> Control:
 	)
 	row.add_child(copy_btn)
 
+	var dl_row := HBoxContainer.new()
+	dl_row.add_theme_constant_override("separation", 8)
+	ev.add_child(dl_row)
+	var dl_btn := Button.new()
+	dl_btn.text = "Export to Downloads"
+	dl_btn.size_flags_horizontal = Control.SIZE_EXPAND_FILL
+	dl_btn.custom_minimum_size.y = 42
+	MapperTheme.make_accent_button(dl_btn, MapperTheme.ACCENT)
+	dl_btn.pressed.connect(_on_export_downloads)
+	dl_row.add_child(dl_btn)
+	var share_btn := Button.new()
+	share_btn.text = "Share JSON"
+	share_btn.size_flags_horizontal = Control.SIZE_EXPAND_FILL
+	share_btn.custom_minimum_size.y = 42
+	share_btn.pressed.connect(_on_share_json)
+	dl_row.add_child(share_btn)
+
 	_shared_dir_edit = _add_labeled_input(ev, "Shared JSON (Desktop)", "/home/mbg/Projects/Godot/campus-shared/data/campus_graph.json")
 	_shared_dir_edit.text = "/home/mbg/Projects/Godot/campus-shared/data/campus_graph.json"
 	var write_shared_btn := Button.new()
@@ -847,11 +864,19 @@ func _update_live_gps_ui(fix: Dictionary) -> void:
 		_acc_lbl.add_theme_color_override("font_color", MapperTheme.GOOD if acc <= 4.0 else MapperTheme.WARN)
 		_samples_lbl.text = "Spread: %.1f m" % float(avg["spread_m"])
 	else:
+		var src := str(fix.get("source", "GNSS"))
+		if src == "WAIT_GPS":
+			_live_pc_lbl.text = "Searching GNSS..."
+			_live_coord_lbl.text = "Go outdoors / allow Fine Location"
+			_acc_lbl.text = "Waiting for satellite fix..."
+			_acc_lbl.add_theme_color_override("font_color", MapperTheme.WARN)
+			_samples_lbl.text = "Samples: %d" % sampler.samples.size()
+			return
 		var lat := float(fix.get("lat", 0.0))
 		var lon := float(fix.get("lon", 0.0))
 		var acc := float(fix.get("accuracy_m", 99.0))
 		_live_pc_lbl.text = PlusCode.encode(lat, lon, 11)
-		_live_coord_lbl.text = "Lat: %.6f  Lon: %.6f (%s)" % [lat, lon, str(fix.get("source", "GNSS"))]
+		_live_coord_lbl.text = "Lat: %.6f  Lon: %.6f (%s)" % [lat, lon, src]
 		_acc_lbl.text = "Live Acc: ±%.1f m" % acc
 		_acc_lbl.add_theme_color_override("font_color", MapperTheme.GOOD if acc <= 4.0 else MapperTheme.WARN)
 		_samples_lbl.text = "Samples: %d" % sampler.samples.size()
@@ -1177,6 +1202,22 @@ func _on_export_json() -> void:
 		target = USER_SAVE_PATH
 	var err := graph.save_to_file(target)
 	_toast("Exported to %s" % target if err == OK else "Export failed (%d)" % err, MapperTheme.GOOD if err == OK else MapperTheme.DANGER)
+
+
+func _on_export_downloads() -> void:
+	var res := sampler.save_to_downloads("campus_graph.json", graph.to_json_string())
+	if res.begins_with("OK:"):
+		_toast("Saved to %s" % res.substr(3), MapperTheme.GOOD)
+	else:
+		_toast("Downloads save: %s (use Save JSON on desktop)" % res, MapperTheme.WARN)
+
+
+func _on_share_json() -> void:
+	if sampler.share_json("campus_graph.json", graph.to_json_string(), "Share Campus Map JSON"):
+		_toast("Opening Share sheet...", MapperTheme.ACCENT)
+	else:
+		DisplayServer.clipboard_set(graph.to_json_string())
+		_toast("Copied JSON to clipboard (Share is Android-only)", MapperTheme.ACCENT)
 
 
 func _on_export_shared() -> void:

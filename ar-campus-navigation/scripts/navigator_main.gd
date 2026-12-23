@@ -381,8 +381,14 @@ func _build_settings_sheet() -> void:
 	_import_path_edit.text = USER_GRAPH_PATH
 	v.add_child(_import_path_edit)
 
+	var imp_dl_btn := Button.new()
+	imp_dl_btn.text = "Import from Downloads (CampusNav)"
+	NavTheme.style_pill_button(imp_dl_btn, NavTheme.GOOD, true)
+	imp_dl_btn.pressed.connect(_on_import_from_downloads)
+	v.add_child(imp_dl_btn)
+
 	var imp_btn := Button.new()
-	imp_btn.text = "Validate & Import JSON"
+	imp_btn.text = "Validate & Import Path Above"
 	NavTheme.style_pill_button(imp_btn, NavTheme.ACCENT, true)
 	imp_btn.pressed.connect(_on_import_graph)
 	v.add_child(imp_btn)
@@ -693,6 +699,31 @@ func _on_map_node_tapped(nid: String) -> void:
 	else:
 		_set_node_position(nid, false)
 		_refresh_bottom_card()
+
+
+func _on_import_from_downloads() -> void:
+	var txt := sensors.read_from_downloads("campus_graph.json")
+	if txt.is_empty():
+		_settings_info.text = "No campus_graph.json found in Downloads/CampusNav yet.\nExport it from Campus Mapper first."
+		return
+	var loaded := GraphModel.load_from_json_string(txt)
+	if loaded == null:
+		_settings_info.text = "ERROR: Downloads/CampusNav/campus_graph.json is invalid JSON."
+		return
+	var vres := GraphValidator.validate(loaded)
+	if not bool(vres["ok"]):
+		_settings_info.text = "Validation failed: %s" % ", ".join(PackedStringArray(vres["errors"]))
+		return
+	graph = loaded
+	graph.save_to_file(USER_GRAPH_PATH)
+	_map_view.configure(graph)
+	_select_initial_position()
+	_rebuild_map_floor_bar()
+	_rebuild_search_filters()
+	_rebuild_search_results()
+	_refresh_settings()
+	_refresh_bottom_card()
+	_settings_info.text = "Imported from Downloads OK: %d buildings, %d nodes, %d edges." % [int(vres["building_count"]), int(vres["node_count"]), int(vres["edge_count"])]
 
 
 func _on_import_graph() -> void:

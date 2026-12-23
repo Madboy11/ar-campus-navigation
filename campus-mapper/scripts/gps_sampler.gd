@@ -20,6 +20,7 @@ var last_average: Dictionary = {}
 var is_recording: bool = false
 var _rng := RandomNumberGenerator.new()
 var _native_singleton: Object = null
+var _native_started: bool = false
 
 
 func _init() -> void:
@@ -27,12 +28,32 @@ func _init() -> void:
 	if OS.get_name() == "Android" and Engine.has_singleton(ANDROID_SINGLETON):
 		_native_singleton = Engine.get_singleton(ANDROID_SINGLETON)
 		use_simulator = false
+		_try_start_native()
+
+
+func _try_start_native() -> void:
+	if _native_singleton == null or _native_started:
+		return
+	var perms := OS.get_granted_permissions()
+	if perms.has("android.permission.ACCESS_FINE_LOCATION") or perms.has("android.permission.ACCESS_COARSE_LOCATION"):
 		if _native_singleton.has_method("startLocationUpdates"):
-			_native_singleton.call("startLocationUpdates", 500)
+			_native_started = bool(_native_singleton.call("startLocationUpdates", 500))
 
 
 func has_native_gps() -> bool:
 	return _native_singleton != null
+
+
+func save_to_downloads(filename: String, content: String) -> String:
+	if _native_singleton != null and _native_singleton.has_method("saveToDownloads"):
+		return str(_native_singleton.call("saveToDownloads", filename, content))
+	return "ERR:desktop_use_save_json"
+
+
+func share_json(filename: String, content: String, title: String) -> bool:
+	if _native_singleton != null and _native_singleton.has_method("shareGraphJson"):
+		return bool(_native_singleton.call("shareGraphJson", filename, content, title))
+	return false
 
 
 func start_recording() -> void:
@@ -59,19 +80,29 @@ func set_sim_location(lat: float, lon: float) -> void:
 
 
 func poll_fix() -> Dictionary:
-	if _native_singleton != null and not use_simulator and _native_singleton.has_method("getLastLocation"):
-		var raw: Variant = _native_singleton.call("getLastLocation")
-		if raw is Dictionary and (raw as Dictionary).has("lat"):
-			var d := raw as Dictionary
-			latest_fix = {
-				"lat": float(d["lat"]),
-				"lon": float(d["lon"]),
-				"alt_m": d.get("alt", null),
-				"accuracy_m": float(d.get("accuracy", 12.0)),
-				"source": str(d.get("provider", "GNSS"))
-			}
-			_record_if_active(latest_fix)
-			return latest_fix
+	if _native_singleton != null and not use_simulator:
+		_try_start_native()
+		if _native_singleton.has_method("getLastLocation"):
+			var raw: Variant = _native_singleton.call("getLastLocation")
+			if raw is Dictionary and bool((raw as Dictionary).get("ok", false)):
+				var d := raw as Dictionary
+				latest_fix = {
+					"lat": float(d["lat"]),
+					"lon": float(d["lon"]),
+					"alt_m": d.get("alt", null),
+					"accuracy_m": float(d.get("accuracy", 20.0)),
+					"source": str(d.get("provider", "GNSS"))
+				}
+				_record_if_active(latest_fix)
+				return latest_fix
+		# Still waiting for first satellite fix on Android — do NOT mix fake SIM coords into real mapping!
+		return {
+			"lat": 0.0,
+			"lon": 0.0,
+			"alt_m": null,
+			"accuracy_m": 999.0,
+			"source": "WAIT_GPS"
+		}
 
 	# Simulated realistic GNSS jitter around base coordinate (Gaussian-like spread)
 	var east := (_rng.randf_range(-1.0, 1.0) + _rng.randf_range(-1.0, 1.0)) * 0.5 * sim_noise_m

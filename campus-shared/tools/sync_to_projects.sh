@@ -44,5 +44,10 @@ for target in "${TARGETS[@]}"; do
   if [[ -d "$SHARED_DIR/assets/floorplans" ]]; then
     cp -r "$SHARED_DIR/assets/floorplans" "$target/assets/floorplans"
   fi
+  if [[ -d "$SHARED_DIR/addons/campus_android_sensors" ]]; then
+    rm -rf "$target/addons/campus_android_sensors"
+    mkdir -p "$target/addons"
+    cp -r "$SHARED_DIR/addons/campus_android_sensors" "$target/addons/campus_android_sensors"
+  fi
   echo "Synced -> $target"
 done
