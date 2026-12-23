@@ -1,0 +1,11 @@
+# Godot 4 caches & build outputs
+**/.godot/
+**/android/
+**/.mono/
+**/export_presets.cfg
+*.log
+*.tmp
+.env
+.env.*
+__pycache__/
+*.pyc

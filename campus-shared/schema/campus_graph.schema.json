@@ -1,0 +1,95 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "campus_graph.schema.json",
+  "title": "Campus Navigation Graph v1",
+  "type": "object",
+  "required": ["schema_version", "campus_id", "campus_name", "updated_at", "buildings", "nodes", "edges"],
+  "properties": {
+    "schema_version": { "type": "integer", "const": 1 },
+    "campus_id": { "type": "string" },
+    "campus_name": { "type": "string" },
+    "data_version": { "type": "integer" },
+    "updated_at": { "type": "string" },
+    "origin_lat": { "type": "number" },
+    "origin_lon": { "type": "number" },
+    "buildings": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["id", "name", "floors"],
+        "properties": {
+          "id": { "type": "string" },
+          "name": { "type": "string" },
+          "short_code": { "type": "string" },
+          "category": { "type": "string" },
+          "center_lat": { "type": "number" },
+          "center_lon": { "type": "number" },
+          "floors": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "required": ["floor", "label"],
+              "properties": {
+                "floor": { "type": "integer" },
+                "label": { "type": "string" },
+                "floorplan_file": { "type": ["string", "null"] },
+                "plan_width_m": { "type": "number" },
+                "plan_height_m": { "type": "number" }
+              }
+            }
+          }
+        }
+      }
+    },
+    "nodes": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["id", "label", "building_id", "floor", "node_type", "lat", "lon", "plus_code", "is_destination"],
+        "properties": {
+          "id": { "type": "string" },
+          "label": { "type": "string" },
+          "building_id": { "type": "string" },
+          "floor": { "type": "integer" },
+          "node_type": {
+            "enum": ["gate", "junction", "building_entrance", "corridor", "stair", "elevator", "ramp", "room", "office", "amenity"]
+          },
+          "lat": { "type": "number" },
+          "lon": { "type": "number" },
+          "plus_code": { "type": "string" },
+          "altitude_m": { "type": ["number", "null"] },
+          "accuracy_m": { "type": ["number", "null"] },
+          "indoor_xy": {
+            "type": ["array", "null"],
+            "items": { "type": "number" },
+            "minItems": 2,
+            "maxItems": 2
+          },
+          "category": { "type": "string" },
+          "description": { "type": "string" },
+          "is_destination": { "type": "boolean" },
+          "is_indoor": { "type": "boolean" },
+          "verified": { "type": "boolean" },
+          "pano_file": { "type": ["string", "null"] },
+          "pano_yaw_offset": { "type": "number" }
+        }
+      }
+    },
+    "edges": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["from", "to", "kind"],
+        "properties": {
+          "from": { "type": "string" },
+          "to": { "type": "string" },
+          "kind": { "enum": ["walk", "indoor_walk", "stair", "elevator", "ramp"] },
+          "weight_m": { "type": "number" },
+          "accessible": { "type": "boolean" },
+          "bidirectional": { "type": "boolean" },
+          "instruction": { "type": "string" }
+        }
+      }
+    }
+  }
+}

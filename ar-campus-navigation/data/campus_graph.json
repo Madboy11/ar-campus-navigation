@@ -1,0 +1,3575 @@
+{
+	"schema_version": 1,
+	"campus_id": "parul_university",
+	"campus_name": "Parul University",
+	"data_version": 2,
+	"updated_at": "2026-12-23T14:28:17Z",
+	"origin_lat": 22.2895,
+	"origin_lon": 73.3635,
+	"buildings": [
+		{
+			"id": "cvr",
+			"name": "C V Raman Center",
+			"short_code": "CVR",
+			"category": "Academic",
+			"center_lat": 22.292246,
+			"center_lon": 73.363148,
+			"floors": [
+				{
+					"floor": 0,
+					"label": "G",
+					"floorplan_file": "cvr/floor_0.jpg",
+					"plan_width_m": 100.0,
+					"plan_height_m": 61.04,
+					"labels": [
+						{
+							"text": "System Support Cell",
+							"x": 42.0,
+							"y": 34.18,
+							"rotation": -90.0
+						},
+						{
+							"text": "AI/ML Lab",
+							"x": 64.0,
+							"y": 39.06,
+							"rotation": 0.0
+						},
+						{
+							"text": "Apple Lab",
+							"x": 68.0,
+							"y": 28.69,
+							"rotation": 90.0
+						},
+						{
+							"text": "Data Centre",
+							"x": 73.0,
+							"y": 29.91,
+							"rotation": 90.0
+						},
+						{
+							"text": "Cyber Security",
+							"x": 81.0,
+							"y": 38.45,
+							"rotation": 90.0
+						},
+						{
+							"text": "Cloud Computing",
+							"x": 77.0,
+							"y": 38.45,
+							"rotation": 90.0
+						},
+						{
+							"text": "AR/VR Lab",
+							"x": 73.0,
+							"y": 17.7,
+							"rotation": 0.0
+						},
+						{
+							"text": "IOT Lab",
+							"x": 80.0,
+							"y": 17.7,
+							"rotation": 19.0
+						},
+						{
+							"text": "Enterence--->>>",
+							"x": 59.0,
+							"y": 39.67,
+							"rotation": -90.0
+						},
+						{
+							"text": "Network Architecture Lab",
+							"x": 69.0,
+							"y": 19.53,
+							"rotation": 0.0
+						},
+						{
+							"text": "Seminar Hall",
+							"x": 63.0,
+							"y": 21.36,
+							"rotation": 0.0
+						},
+						{
+							"text": "<<---Way To Stairs",
+							"x": 54.0,
+							"y": 31.13,
+							"rotation": 17.0
+						}
+					]
+				},
+				{
+					"floor": 1,
+					"label": "1F",
+					"floorplan_file": "cvr/floor_1.png",
+					"plan_width_m": 40.0,
+					"plan_height_m": 30.0
+				},
+				{
+					"floor": 2,
+					"label": "2F",
+					"floorplan_file": "cvr/floor_2.png",
+					"plan_width_m": 40.0,
+					"plan_height_m": 30.0
+				}
+			]
+		},
+		{
+			"id": "library",
+			"name": "Central Library",
+			"short_code": "LIB",
+			"category": "Academic",
+			"center_lat": 22.2902,
+			"center_lon": 73.36275,
+			"floors": [
+				{
+					"floor": 0,
+					"label": "G",
+					"floorplan_file": null,
+					"plan_width_m": 30.0,
+					"plan_height_m": 24.0
+				}
+			]
+		},
+		{
+			"id": "admin",
+			"name": "Admin Block",
+			"short_code": "ADM",
+			"category": "Admin",
+			"center_lat": 22.28862,
+			"center_lon": 73.36395,
+			"floors": [
+				{
+					"floor": 0,
+					"label": "G",
+					"floorplan_file": null,
+					"plan_width_m": 30.0,
+					"plan_height_m": 24.0
+				}
+			]
+		},
+		{
+			"id": "tagore",
+			"name": "Tagore Bhavan A",
+			"short_code": "TGA",
+			"category": "Hostel",
+			"center_lat": 22.29125,
+			"center_lon": 73.3639,
+			"floors": [
+				{
+					"floor": 0,
+					"label": "G",
+					"floorplan_file": null,
+					"plan_width_m": 30.0,
+					"plan_height_m": 24.0
+				}
+			]
+		}
+	],
+	"nodes": [
+		{
+			"id": "main_gate",
+			"label": "Main Gate",
+			"building_id": "campus",
+			"floor": 0,
+			"node_type": "gate",
+			"lat": 22.287688,
+			"lon": 73.364648,
+			"category": "Entrance",
+			"description": "Main campus entry gate",
+			"is_destination": true,
+			"is_indoor": false,
+			"verified": true,
+			"indoor_xy": null,
+			"pano_file": null,
+			"pano_yaw_offset": 0.0,
+			"plus_code": "7JJM79Q7+3VC",
+			"altitude_m": null,
+			"accuracy_m": 3.5
+		},
+		{
+			"id": "admin_ent",
+			"label": "Admin Block",
+			"building_id": "admin",
+			"floor": 0,
+			"node_type": "building_entrance",
+			"lat": 22.28862,
+			"lon": 73.36395,
+			"category": "Admin",
+			"description": "Registrar & admissions (sample coord)",
+			"is_destination": true,
+			"is_indoor": false,
+			"verified": false,
+			"indoor_xy": null,
+			"pano_file": null,
+			"pano_yaw_offset": 0.0,
+			"plus_code": "7JJM79Q7+CHW",
+			"altitude_m": null,
+			"accuracy_m": null
+		},
+		{
+			"id": "pu_circle",
+			"label": "PU Circle",
+			"building_id": "campus",
+			"floor": 0,
+			"node_type": "junction",
+			"lat": 22.2895,
+			"lon": 73.3635,
+			"category": "Landmark",
+			"description": "Central campus roundabout",
+			"is_destination": true,
+			"is_indoor": false,
+			"verified": true,
+			"indoor_xy": null,
+			"pano_file": null,
+			"pano_yaw_offset": 0.0,
+			"plus_code": "7JJM79Q7+RC2",
+			"altitude_m": null,
+			"accuracy_m": 3.5
+		},
+		{
+			"id": "library_ent",
+			"label": "Central Library",
+			"building_id": "library",
+			"floor": 0,
+			"node_type": "building_entrance",
+			"lat": 22.2902,
+			"lon": 73.36275,
+			"category": "Academic",
+			"description": "Main library entrance (sample coord)",
+			"is_destination": true,
+			"is_indoor": false,
+			"verified": false,
+			"indoor_xy": null,
+			"pano_file": null,
+			"pano_yaw_offset": 0.0,
+			"plus_code": "7JJM79R7+34J",
+			"altitude_m": null,
+			"accuracy_m": null
+		},
+		{
+			"id": "tea_post",
+			"label": "Tea Post Junction",
+			"building_id": "campus",
+			"floor": 0,
+			"node_type": "amenity",
+			"lat": 22.29005,
+			"lon": 73.36342,
+			"category": "Food",
+			"description": "Campus cafe junction (sample coord)",
+			"is_destination": true,
+			"is_indoor": false,
+			"verified": false,
+			"indoor_xy": null,
+			"pano_file": null,
+			"pano_yaw_offset": 0.0,
+			"plus_code": "7JJM79R7+29F",
+			"altitude_m": null,
+			"accuracy_m": null
+		},
+		{
+			"id": "supermarket",
+			"label": "Campus Supermarket",
+			"building_id": "campus",
+			"floor": 0,
+			"node_type": "amenity",
+			"lat": 22.29048,
+			"lon": 73.3637,
+			"category": "Food",
+			"description": "Essential stores & snacks (sample coord)",
+			"is_destination": true,
+			"is_indoor": false,
+			"verified": false,
+			"indoor_xy": null,
+			"pano_file": null,
+			"pano_yaw_offset": 0.0,
+			"plus_code": "7JJM79R7+5FW",
+			"altitude_m": null,
+			"accuracy_m": null
+		},
+		{
+			"id": "temple_junc",
+			"label": "Temple Walkway",
+			"building_id": "campus",
+			"floor": 0,
+			"node_type": "junction",
+			"lat": 22.2909,
+			"lon": 73.36355,
+			"category": "Landmark",
+			"description": "Walkway junction (sample coord)",
+			"is_destination": false,
+			"is_indoor": false,
+			"verified": false,
+			"indoor_xy": null,
+			"pano_file": null,
+			"pano_yaw_offset": 0.0,
+			"plus_code": "7JJM79R7+9C7",
+			"altitude_m": null,
+			"accuracy_m": null
+		},
+		{
+			"id": "tagore_a",
+			"label": "Tagore Bhavan A",
+			"building_id": "tagore",
+			"floor": 0,
+			"node_type": "building_entrance",
+			"lat": 22.29125,
+			"lon": 73.3639,
+			"category": "Hostel",
+			"description": "Hostel block entrance (sample coord)",
+			"is_destination": true,
+			"is_indoor": false,
+			"verified": false,
+			"indoor_xy": null,
+			"pano_file": null,
+			"pano_yaw_offset": 0.0,
+			"plus_code": "7JJM79R7+GH2",
+			"altitude_m": null,
+			"accuracy_m": null
+		},
+		{
+			"id": "kathi_junc",
+			"label": "Kathi Junction",
+			"building_id": "campus",
+			"floor": 0,
+			"node_type": "junction",
+			"lat": 22.291688,
+			"lon": 73.36402,
+			"category": "Food",
+			"description": "Kathi roll corner (sample coord)",
+			"is_destination": true,
+			"is_indoor": false,
+			"verified": false,
+			"indoor_xy": null,
+			"pano_file": null,
+			"pano_yaw_offset": 0.0,
+			"plus_code": "7JJM79R7+MJC",
+			"altitude_m": null,
+			"accuracy_m": null
+		},
+		{
+			"id": "cv_circle",
+			"label": "CV Circle",
+			"building_id": "campus",
+			"floor": 0,
+			"node_type": "junction",
+			"lat": 22.292,
+			"lon": 73.36352,
+			"category": "Landmark",
+			"description": "Roundabout outside CV Raman (sample coord)",
+			"is_destination": false,
+			"is_indoor": false,
+			"verified": false,
+			"indoor_xy": null,
+			"pano_file": null,
+			"pano_yaw_offset": 0.0,
+			"plus_code": "7JJM79R7+RC2",
+			"altitude_m": null,
+			"accuracy_m": null
+		},
+		{
+			"id": "cvr_g_scene1",
+			"label": "CV Raman Center Entrance",
+			"building_id": "cvr",
+			"floor": 0,
+			"node_type": "building_entrance",
+			"lat": 22.292246,
+			"lon": 73.363148,
+			"category": "Entrance",
+			"description": "Main south entry into CV Raman Ground Floor",
+			"is_destination": true,
+			"is_indoor": false,
+			"verified": true,
+			"indoor_xy": [
+				59.0,
+				41.5
+			],
+			"pano_file": "cvr_g/scene1.webp",
+			"pano_yaw_offset": 0.0,
+			"source_scene": "scene1",
+			"plus_code": "7JJM79R7+V7R",
+			"altitude_m": null,
+			"accuracy_m": 3.5
+		},
+		{
+			"id": "cvr_g_scene2",
+			"label": "CV Raman Center (2)",
+			"building_id": "cvr",
+			"floor": 0,
+			"node_type": "corridor",
+			"lat": 22.292265,
+			"lon": 73.363148,
+			"category": "Entrance",
+			"description": "CV Raman Ground \u2022 CV RAMAN CENTER",
+			"is_destination": false,
+			"is_indoor": true,
+			"verified": true,
+			"indoor_xy": [
+				59.0,
+				39.06
+			],
+			"pano_file": "cvr_g/scene2.webp",
+			"pano_yaw_offset": 18.4,
+			"source_scene": "scene2",
+			"plus_code": "7JJM79R7+W72",
+			"altitude_m": null,
+			"accuracy_m": 3.5
+		},
+		{
+			"id": "cvr_g_scene3",
+			"label": "CV Raman Center (3)",
+			"building_id": "cvr",
+			"floor": 0,
+			"node_type": "corridor",
+			"lat": 22.292279,
+			"lon": 73.363156,
+			"category": "Entrance",
+			"description": "CV Raman Ground \u2022 CV RAMAN CENTER",
+			"is_destination": false,
+			"is_indoor": true,
+			"verified": true,
+			"indoor_xy": [
+				60.0,
+				37.23
+			],
+			"pano_file": "cvr_g/scene3.webp",
+			"pano_yaw_offset": -20.0,
+			"source_scene": "scene3",
+			"plus_code": "7JJM79R7+W76",
+			"altitude_m": null,
+			"accuracy_m": 3.5
+		},
+		{
+			"id": "cvr_g_scene4",
+			"label": "Student Help Desk",
+			"building_id": "cvr",
+			"floor": 0,
+			"node_type": "office",
+			"lat": 22.292325,
+			"lon": 73.363024,
+			"category": "Admin",
+			"description": "Ground floor help desk (West wing)",
+			"is_destination": true,
+			"is_indoor": true,
+			"verified": true,
+			"indoor_xy": [
+				44.0,
+				31.13
+			],
+			"pano_file": "cvr_g/scene4.webp",
+			"pano_yaw_offset": 159.4,
+			"source_scene": "scene4",
+			"plus_code": "7JJM79R7+W6J",
+			"altitude_m": null,
+			"accuracy_m": 3.5
+		},
+		{
+			"id": "cvr_g_scene5",
+			"label": "Student Help Desk (5)",
+			"building_id": "cvr",
+			"floor": 0,
+			"node_type": "corridor",
+			"lat": 22.292288,
+			"lon": 73.363049,
+			"category": "Admin",
+			"description": "CV Raman Ground \u2022 Student Help Desk",
+			"is_destination": false,
+			"is_indoor": true,
+			"verified": true,
+			"indoor_xy": [
+				47.0,
+				36.01
+			],
+			"pano_file": "cvr_g/scene5.webp",
+			"pano_yaw_offset": 59.4,
+			"source_scene": "scene5",
+			"plus_code": "7JJM79R7+W67",
+			"altitude_m": null,
+			"accuracy_m": 3.5
+		},
+		{
+			"id": "cvr_g_scene6",
+			"label": "L-102 AI & ML Lab",
+			"building_id": "cvr",
+			"floor": 0,
+			"node_type": "room",
+			"lat": 22.292279,
+			"lon": 73.363198,
+			"category": "Academic",
+			"description": "Artificial Intelligence & Machine Learning Lab",
+			"is_destination": true,
+			"is_indoor": true,
+			"verified": true,
+			"indoor_xy": [
+				65.0,
+				37.23
+			],
+			"pano_file": "cvr_g/scene6.webp",
+			"pano_yaw_offset": 90.0,
+			"source_scene": "scene6",
+			"info_notes": [
+				{
+					"title": "L-102 ARTIFICIAL INTELLIGENCE & MACHINE LEARNING LAB",
+					"description": "Purpose\n\u2022 Designing, training, and deploying Machine Learning and Deep Learning models\n\u2022 Exploring Artificial Intelligence techniques including NLP, Computer Vision, and Reinforcement Learning\n\u2022 Working with real-world datasets for predictive analytics and pattern recognition\n\u2022 Building intelligent systems using supervised, unsupervised, and semi-supervised learning\nKey Equipment\n\u2022 High-performance GPU workstations (NVIDIA CUDA-enabled) for model training\n\u2022 AI/ML frameworks \u2013 TensorFlow, PyTorch, Keras, and Scikit-learn\n\u2022 Jupyter Notebook and Google Colab environments for interactive development\n\u2022 Large-scale datasets and data preprocessing pipelines\n\u2022 Cloud-based AI services \u2013 AWS SageMaker, Google AI Platform, and Azure ML\nSkills Developed\n\u2022 Machine Learning model design, training, and e"
+				}
+			],
+			"plus_code": "7JJM79R7+W78",
+			"altitude_m": null,
+			"accuracy_m": 3.5
+		},
+		{
+			"id": "cvr_g_scene7",
+			"label": "Apple Training Center (7)",
+			"building_id": "cvr",
+			"floor": 0,
+			"node_type": "corridor",
+			"lat": 22.292321,
+			"lon": 73.363247,
+			"category": "Academic",
+			"description": "CV Raman Ground \u2022 APPLE AUTHORIZED TRAINING CENTER",
+			"is_destination": false,
+			"is_indoor": true,
+			"verified": true,
+			"indoor_xy": [
+				71.0,
+				31.74
+			],
+			"pano_file": "cvr_g/scene7.webp",
+			"pano_yaw_offset": -108.4,
+			"source_scene": "scene7",
+			"info_notes": [
+				{
+					"title": "Apple Authorized Training Center",
+					"description": "Purpose\n\u2022 Providing official Apple-certified training for iOS, macOS, watchOS, and visionOS app development\n\u2022 Hands-on learning of Swift programming, SwiftUI, and UIKit frameworks\n\u2022 Building production-ready applications for the Apple ecosystem\n\u2022 Preparing students for Apple Developer certifications and App Store deployment\nKey Equipment\n\u2022 Apple iMac with M1 Chip and 8GB Memory\n\u2022 iPad Pro 6th Generation (12.9-inch)\n\u2022 iPad 10th Generation\n\u2022 iPhone 14\n\u2022 iPhone 14 Pro\n\u2022 Xcode IDE with Interface Builder, Instruments, and Simulator\n\u2022 Large interactive display for live coding demonstrations and UI previews\nSkills Developed\n\u2022 Swift programming and modern app architecture (MVVM, MVC)\n\u2022 UI development using SwiftUI and UIKit with responsive layouts\n\u2022 Core Data, CloudKit, and RESTful API integration"
+				}
+			],
+			"plus_code": "7JJM79R7+W7H",
+			"altitude_m": null,
+			"accuracy_m": 3.5
+		},
+		{
+			"id": "cvr_g_scene8",
+			"label": "Apple Authorized Training Center",
+			"building_id": "cvr",
+			"floor": 0,
+			"node_type": "room",
+			"lat": 22.292316,
+			"lon": 73.363222,
+			"category": "Academic",
+			"description": "Apple lab & device studio",
+			"is_destination": true,
+			"is_indoor": true,
+			"verified": true,
+			"indoor_xy": [
+				68.0,
+				32.35
+			],
+			"pano_file": "cvr_g/scene8.webp",
+			"pano_yaw_offset": 71.6,
+			"source_scene": "scene8",
+			"info_notes": [
+				{
+					"title": "iPhone 14 Pro",
+					"description": "iPhone 14 Pro\n\u2022 Display: 6.1-inch Super Retina XDR with ProMotion (120Hz) and Always-On display\n\u2022 Chip: A16 Bionic chip with 6-core CPU and 5-core GPU\n\u2022 Camera: 48MP Main + 12MP Ultra Wide + 12MP Telephoto with 3x optical zoom\n\u2022 Storage: Available in 128GB, 256GB, 512GB, and 1TB\n\u2022 Features: Dynamic Island, Crash Detection, Emergency SOS via satellite, Ceramic Shield front, Surgical-grade stainless steel design\n\u2022 Use in Lab: Used for testing and deploying iOS applications built with Swift and SwiftUI, debugging with Xcode Instruments, and real-device performance profiling"
+				},
+				{
+					"title": "iPhone 14",
+					"description": "iPhone 14\n\u2022 Display: 6.1-inch Super Retina XDR OLED display\n\u2022 Chip: A15 Bionic chip with 5-core GPU\n\u2022 Camera: 12MP Main with larger sensor + 12MP Ultra Wide, Photonic Engine\n\u2022 Storage: Available in 128GB, 256GB, and 512GB\n\u2022 Features: Crash Detection, Emergency SOS via satellite, Action Mode for video stabilization, Ceramic Shield front, aerospace-grade aluminum design\n\u2022 Use in Lab: Used for hands-on iOS app development and testing, SwiftUI previews on real hardware, and learning Apple's Human Interface Guidelines through real-device interaction"
+				},
+				{
+					"title": "iMac with M1 Chip",
+					"description": "iMac with M1 Chip\n\u2022 Display: 24-inch 4.5K Retina display with P3 wide color and 500 nits brightness\n\u2022 Chip: Apple M1 chip with 8-core CPU and 7-core or 8-core GPU\n\u2022 Memory: 8GB unified memory (configurable up to 16GB)\n\u2022 Storage: 256GB or 512GB SSD (configurable up to 1TB)\n\u2022 Features: 1080p FaceTime HD camera, six-speaker sound system with Spatial Audio, Magic Keyboard with Touch ID, two Thunderbolt/USB 4 ports\n\u2022 Use in Lab: Primary development workstation for building iOS, macOS, watchOS, and visionOS applications using Xcode IDE, running simulators, and performing UI/UX design with SwiftUI previews"
+				}
+			],
+			"plus_code": "7JJM79R7+W7H",
+			"altitude_m": null,
+			"accuracy_m": 3.5
+		},
+		{
+			"id": "cvr_g_scene9",
+			"label": "Student Help Desk (9)",
+			"building_id": "cvr",
+			"floor": 0,
+			"node_type": "corridor",
+			"lat": 22.292279,
+			"lon": 73.363272,
+			"category": "Admin",
+			"description": "CV Raman Ground \u2022 Student Help Desk",
+			"is_destination": false,
+			"is_indoor": true,
+			"verified": true,
+			"indoor_xy": [
+				74.0,
+				37.23
+			],
+			"pano_file": "cvr_g/scene9.webp",
+			"pano_yaw_offset": 90.0,
+			"source_scene": "scene9",
+			"info_notes": [
+				{
+					"title": "Student Help Desk",
+					"description": "Student Help Desk\nInfrastructure & Hardware\u2022 Dell R740xd (24 Bay) Blade Servers \u2013 6 Nos\n\u2022 Dell ME4012 Storage Controllers with 49 TB Storage \u2013 2 Nos\n\u2022 VMware vSphere Standard Subscription \u2013 12 Nos\n\u2022 VMware Infrastructure Monitoring & Management \u2013 2 Nos\n\u2022 VMware vCenter Server License \u2013 4 Nos\n\u2022 Veeam Backup & Replication Enterprise Plus Suite License\n\u2022 Dell S5248F-ON Core Switch \u2013 25 Nos (100 Gbps Ports) \u2013 2 Nos (Duplicate)\nNetworking & Power\u2022 Dell S4148F-ON Core Switch \u2013 25 Nos (100 Gbps Ports)\n\u2022 Cisco Load Balancer Appliance \u2013 1 No (Duplicate)\n\u2022 Temp, Humidity & Air Flow Controller \u2013 2 Nos\n\u2022 Temp & Humidity Sensors for Fire Detection & Suppression System\n\u2022 Water Leak Detection System\n\u2022 Door Switch Sensors for Server Rooms\n\u2022 UPS: 60 KVA \u2013 Backup up to 4 Hours for Data Centre (Duplicate)\nSe"
+				}
+			],
+			"plus_code": "7JJM79R7+W86",
+			"altitude_m": null,
+			"accuracy_m": 3.5
+		},
+		{
+			"id": "cvr_g_scene10",
+			"label": "L-102 AI & ML Lab (10)",
+			"building_id": "cvr",
+			"floor": 0,
+			"node_type": "corridor",
+			"lat": 22.292265,
+			"lon": 73.363198,
+			"category": "Academic",
+			"description": "CV Raman Ground \u2022 L-102 ARTIFICIAL INTELLIGENCE & MACHINE LEARNING LAB",
+			"is_destination": false,
+			"is_indoor": true,
+			"verified": true,
+			"indoor_xy": [
+				65.0,
+				39.06
+			],
+			"pano_file": "cvr_g/scene10.webp",
+			"pano_yaw_offset": 101.6,
+			"source_scene": "scene10",
+			"info_notes": [
+				{
+					"title": "PC INFORMATION",
+					"description": "PC INFORMATION\n\ud83d\udda5\ufe0f Device Details\u2022 Model: HP High Performance Workstation\n\u2022 System Type: 64-bit (x64-based PC)\n\u2022 Manufacturer: HP\n\u2699\ufe0f Processor\u2022 Current CPU: Intel Core i9-14900 (14th Gen)\n\u2022 Cores/Threads: 24 Cores / 32 Threads\n\u2022 Base Speed: 2.0 GHz\n\ud83e\udde0 Memory (RAM)\u2022 Installed RAM: 32 GB\n\u2022 Usable RAM: 31.8 GB\n\ud83d\udcbe Storage\u2022 Primary Storage: 1 TB NVMe SSD\n\ud83c\udfae Graphics\u2022 GPU: Dedicated High-Performance GPU\n\ud83e\ude9f Operating System\u2022 OS: Windows 11 Pro\n\ud83d\udd10 System Features\u2022 BIOS Mode: UEFI\n\u2022 Virtualization: Enabled\n\u2022 Secure Boot: On\n\ud83c\udfaf PERFORMANCE STATUS\u2022 \u2705 Current System: Ultra Performance (Best for AI / heavy tasks)"
+				}
+			],
+			"plus_code": "7JJM79R7+W74",
+			"altitude_m": null,
+			"accuracy_m": 3.5
+		},
+		{
+			"id": "cvr_g_scene11",
+			"label": "L-102 AI & ML Lab (11)",
+			"building_id": "cvr",
+			"floor": 0,
+			"node_type": "corridor",
+			"lat": 22.29226,
+			"lon": 73.363214,
+			"category": "Academic",
+			"description": "CV Raman Ground \u2022 L-102 ARTIFICIAL INTELLIGENCE & MACHINE LEARNING LAB",
+			"is_destination": false,
+			"is_indoor": true,
+			"verified": true,
+			"indoor_xy": [
+				67.0,
+				39.67
+			],
+			"pano_file": "cvr_g/scene11.webp",
+			"pano_yaw_offset": 116.6,
+			"source_scene": "scene11",
+			"plus_code": "7JJM79R7+W74",
+			"altitude_m": null,
+			"accuracy_m": 3.5
+		},
+		{
+			"id": "cvr_g_scene12",
+			"label": "L-102 AI & ML Lab (12)",
+			"building_id": "cvr",
+			"floor": 0,
+			"node_type": "corridor",
+			"lat": 22.292255,
+			"lon": 73.363231,
+			"category": "Academic",
+			"description": "CV Raman Ground \u2022 L-102 ARTIFICIAL INTELLIGENCE & MACHINE LEARNING LAB",
+			"is_destination": false,
+			"is_indoor": true,
+			"verified": true,
+			"indoor_xy": [
+				69.0,
+				40.28
+			],
+			"pano_file": "cvr_g/scene12.webp",
+			"pano_yaw_offset": 146.6,
+			"source_scene": "scene12",
+			"plus_code": "7JJM79R7+W75",
+			"altitude_m": null,
+			"accuracy_m": 3.5
+		},
+		{
+			"id": "cvr_g_scene13",
+			"label": "Student Help Desk (13)",
+			"building_id": "cvr",
+			"floor": 0,
+			"node_type": "corridor",
+			"lat": 22.292302,
+			"lon": 73.363272,
+			"category": "Admin",
+			"description": "CV Raman Ground \u2022 Student Help Desk",
+			"is_destination": false,
+			"is_indoor": true,
+			"verified": true,
+			"indoor_xy": [
+				74.0,
+				34.18
+			],
+			"pano_file": "cvr_g/scene13.webp",
+			"pano_yaw_offset": 21.8,
+			"source_scene": "scene13",
+			"info_notes": [
+				{
+					"title": "Parul Map",
+					"description": ""
+				}
+			],
+			"plus_code": "7JJM79R7+W8C",
+			"altitude_m": null,
+			"accuracy_m": 3.5
+		},
+		{
+			"id": "cvr_g_scene14",
+			"label": "Student Help Desk (14)",
+			"building_id": "cvr",
+			"floor": 0,
+			"node_type": "corridor",
+			"lat": 22.292325,
+			"lon": 73.363288,
+			"category": "Admin",
+			"description": "CV Raman Ground \u2022 Student Help Desk",
+			"is_destination": false,
+			"is_indoor": true,
+			"verified": true,
+			"indoor_xy": [
+				76.0,
+				31.13
+			],
+			"pano_file": "cvr_g/scene14.webp",
+			"pano_yaw_offset": -45.0,
+			"source_scene": "scene14",
+			"plus_code": "7JJM79R7+W8M",
+			"altitude_m": null,
+			"accuracy_m": 3.5
+		},
+		{
+			"id": "cvr_g_scene15",
+			"label": "Data Center",
+			"building_id": "cvr",
+			"floor": 0,
+			"node_type": "room",
+			"lat": 22.292335,
+			"lon": 73.363272,
+			"category": "Academic",
+			"description": "Campus server & network rack center",
+			"is_destination": true,
+			"is_indoor": true,
+			"verified": true,
+			"indoor_xy": [
+				74.0,
+				29.91
+			],
+			"pano_file": "cvr_g/scene15.webp",
+			"pano_yaw_offset": -80.0,
+			"source_scene": "scene15",
+			"info_notes": [
+				{
+					"title": "Rack 1 \u2013 ISP Connectivity",
+					"description": "Rack 1 \u2013 ISP Connectivity\n\u2022 ISP (Internet Service Provider) Infrastructure\n\u2022 \u27a1\ufe0f Handles external internet connectivity\n\u2022 \u27a1 Class A category ISP services\n\u2022 \u27a1\ufe0f Ensures stable and high-availability Internet"
+				},
+				{
+					"title": "Rack 2 \u2013 CCTV Storage",
+					"description": "Rack 2 \u2013 CCTV Storage\n\u2022 NVR (Network Video Recorder)\n\u2022 \u27a1\ufe0f Dedicated for surveillance recording"
+				},
+				{
+					"title": "Rack 3 \u2013 CCTV Storage",
+					"description": "Rack 3 \u2013 CCTV Storage\n\u2022 NVR (Network Video Recorder)\n\u2022 \u27a1\ufe0f Dedicated for surveillance recording"
+				}
+			],
+			"plus_code": "7JJM79R7+W8J",
+			"altitude_m": null,
+			"accuracy_m": 3.5
+		},
+		{
+			"id": "cvr_g_scene16",
+			"label": "Data Center (16)",
+			"building_id": "cvr",
+			"floor": 0,
+			"node_type": "corridor",
+			"lat": 22.292349,
+			"lon": 73.363272,
+			"category": "Academic",
+			"description": "CV Raman Ground \u2022 DATA CENTER",
+			"is_destination": false,
+			"is_indoor": true,
+			"verified": true,
+			"indoor_xy": [
+				74.0,
+				28.08
+			],
+			"pano_file": "cvr_g/scene16.webp",
+			"pano_yaw_offset": -90.0,
+			"source_scene": "scene16",
+			"info_notes": [
+				{
+					"title": "Rack 4 \u2013 CCTV Storage",
+					"description": "Rack 4 \u2013 CCTV Storage\n\u2022 NVR (Network Video Recorder)\n\u2022 \u27a1\ufe0f Dedicated for surveillance recording"
+				},
+				{
+					"title": "Rack 5 \u2013 CCTV Storage",
+					"description": "Rack 5 \u2013 CCTV Storage\n\u2022 NVR (Network Video Recorder)\n\u2022 \u27a1\ufe0f Dedicated for surveillance recording"
+				},
+				{
+					"title": "Rack 6 \u2013 Network Security & Distribution",
+					"description": "Rack 6 \u2013 Network Security & Distribution\n\u2022 Palo Alto Firewall\n\u2022 \u27a1\ufe0f Provides network security, threat prevention, and traffic filtering\n\u2022 Distribution Switch"
+				}
+			],
+			"plus_code": "7JJM79R7+W8J",
+			"altitude_m": null,
+			"accuracy_m": 3.5
+		},
+		{
+			"id": "cvr_g_scene17",
+			"label": "Data Center (17)",
+			"building_id": "cvr",
+			"floor": 0,
+			"node_type": "corridor",
+			"lat": 22.292363,
+			"lon": 73.363272,
+			"category": "Academic",
+			"description": "CV Raman Ground \u2022 DATA CENTER",
+			"is_destination": false,
+			"is_indoor": true,
+			"verified": true,
+			"indoor_xy": [
+				74.0,
+				26.25
+			],
+			"pano_file": "cvr_g/scene17.webp",
+			"pano_yaw_offset": -90.0,
+			"source_scene": "scene17",
+			"info_notes": [
+				{
+					"title": "Rack 7 \u2013 Smart Integrated Data Center",
+					"description": "Rack 7 \u2013 Smart Integrated Data Center\nVertiv SmartCabinet \u2013 Data Center in a Box\nKey Features:\u2022 Integrated precision cooling system\n\u2022 Automated fire suppression (CO\u2082 / clean agent)\n\u2022 Environmental monitoring (humidity & water leak detection)\n\u2022 Biometric access control (fingerprint-based)\n\u2022 Emergency backup fans\nInstalled Equipment:\u2022 Dell EMC PowerEdge Servers\n\u2022 Dell EMC SAN Storage\n\u2022 HP HPC GPU Server\n\u2022 VMware and Hyper V"
+				},
+				{
+					"title": "Rack 8 \u2013 Core Network Rack",
+					"description": "Rack 8 \u2013 Core Network Rack\n\u2022 Core/Tore Network Fiber Switches\n\u2022 \u27a1\ufe0f Handles backbone network traffic\n\u2022 \u27a1\ufe0f Supports high-speed Ethernet and fiber connectivity\n\u2022 High-density cabling infrastructure"
+				},
+				{
+					"title": "Rack 9 \u2013 Video Surveillance Server",
+					"description": "Rack 9 \u2013 Video Surveillance Server\n\u2022 DSS (Dahua Security System)\n\u2022 \u27a1\ufe0f Intelligent video surveillance management server\n\u2022 \u27a1\ufe0f Provides centralized monitoring and analytics"
+				}
+			],
+			"plus_code": "7JJM79R7+W8R",
+			"altitude_m": null,
+			"accuracy_m": 3.5
+		},
+		{
+			"id": "cvr_g_scene18",
+			"label": "Data Center (18)",
+			"building_id": "cvr",
+			"floor": 0,
+			"node_type": "corridor",
+			"lat": 22.292376,
+			"lon": 73.363272,
+			"category": "Academic",
+			"description": "CV Raman Ground \u2022 DATA CENTER",
+			"is_destination": false,
+			"is_indoor": true,
+			"verified": true,
+			"indoor_xy": [
+				74.0,
+				24.41
+			],
+			"pano_file": "cvr_g/scene18.webp",
+			"pano_yaw_offset": 79.7,
+			"source_scene": "scene18",
+			"info_notes": [
+				{
+					"title": "Rack 10 \u2013 Surveillance Recording",
+					"description": "Rack 10 \u2013 Surveillance Recording\n\u2022 NVR (Network Video Recorder)\n\u2022 \u27a1\ufe0f Used for centralized CCTV recording and storage"
+				},
+				{
+					"title": "Rack 11 \u2013 Surveillance Recording",
+					"description": "Rack 11 \u2013 Surveillance Recording\n\u2022 NVR (Network Video Recorder)\n\u2022 \u27a1\ufe0f Used for centralized CCTV recording and storage"
+				},
+				{
+					"title": "Rack 12 \u2013 High Performance Systems",
+					"description": "Rack 12 \u2013 High Performance Systems\n\u2022 CDAC Supercomputer\n\u2022 NAS (Network Attached Storage) Device\n\u2022 GPU Tower Server\n\u2022 \u27a1\ufe0f Supports high-performance computing, data analytics, and GPU-based workloads"
+				}
+			],
+			"plus_code": "7JJM79R7+X82",
+			"altitude_m": null,
+			"accuracy_m": 3.5
+		},
+		{
+			"id": "cvr_g_scene19",
+			"label": "L-103 / L-104 Corridor (19)",
+			"building_id": "cvr",
+			"floor": 0,
+			"node_type": "corridor",
+			"lat": 22.292279,
+			"lon": 73.363305,
+			"category": "Academic",
+			"description": "CV Raman Ground \u2022 L-103 CLOUD COMPUTING & L-104 CYBAR SECURITY LAB",
+			"is_destination": false,
+			"is_indoor": true,
+			"verified": true,
+			"indoor_xy": [
+				78.0,
+				37.23
+			],
+			"pano_file": "cvr_g/scene19.webp",
+			"pano_yaw_offset": -166.0,
+			"source_scene": "scene19",
+			"info_notes": [
+				{
+					"title": "L-104 Cyber Security Lab",
+					"description": "Purpose\n\u2022 Monitoring client's critical data and network activities\n\u2022 Detecting and responding to cybersecurity threats\n\u2022 Learning real-time security monitoring and incident response\n\u2022 Improving data protection and threat prevention techniques\nKey Equipment\n\u2022 SIEM tools (Security Information and Event Management)\n\u2022 Firewalls and Intrusion Detection Systems (IDS/IPS)\n\u2022 Security monitoring dashboards\n\u2022 Threat intelligence and analysis tools\n\u2022 Secure servers and network monitoring systems\nSkills Developed\n\u2022 Security threat detection and analysis\n\u2022 Incident response and mitigation\n\u2022 Network security monitoring\n\u2022 Cyber attack investigation\n\u2022 Data protection and risk management"
+				},
+				{
+					"title": "L-103 Cloud Computing Lab",
+					"description": "Purpose\n\u2022 Deploying and managing cloud-based infrastructure and services\n\u2022 Working with virtualization, containerization, and cloud orchestration\n\u2022 Learning IaaS, PaaS, and SaaS cloud service models\n\u2022 Building scalable and distributed applications on cloud platforms\nKey Equipment\n\u2022 Cloud platforms \u2013 AWS, Microsoft Azure, and Google Cloud (GCP)\n\u2022 Virtualization tools \u2013 VMware, VirtualBox, and Hyper-V\n\u2022 Containerization \u2013 Docker and Kubernetes clusters\n\u2022 High-performance servers with multi-core processors and high RAM\n\u2022 Networking equipment for cloud simulation and SDN labs\nSkills Developed\n\u2022 Cloud architecture design and deployment\n\u2022 DevOps practices \u2013 CI/CD pipelines, Infrastructure as Code\n\u2022 Containerization and microservices orchestration\n\u2022 Cloud security, identity management, and access"
+				}
+			],
+			"plus_code": "7JJM79R7+W87",
+			"altitude_m": null,
+			"accuracy_m": 3.5
+		},
+		{
+			"id": "cvr_g_scene20",
+			"label": "L-103 Cloud Computing Lab",
+			"building_id": "cvr",
+			"floor": 0,
+			"node_type": "room",
+			"lat": 22.29226,
+			"lon": 73.363297,
+			"category": "Academic",
+			"description": "Cloud Computing laboratory",
+			"is_destination": true,
+			"is_indoor": true,
+			"verified": true,
+			"indoor_xy": [
+				77.0,
+				39.67
+			],
+			"pano_file": "cvr_g/scene20.webp",
+			"pano_yaw_offset": -90.0,
+			"source_scene": "scene20",
+			"info_notes": [
+				{
+					"title": "PC INFORMATION",
+					"description": "PC INFORMATION\n\ud83d\udda5\ufe0f Device Details\u2022 Model: HP Pro Tower 280 G9 PCI Desktop PC\n\u2022 System Type: 64-bit (x64-based PC)\n\u2022 Manufacturer: HP\n\u2699\ufe0f Processor\u2022 Current CPU: Intel Core i7-12700 (12th Gen)\n\u2022 Cores/Threads: 12 Cores / 20 Threads\n\u2022 Base Speed: 2.10 GHz\n\ud83e\udde0 Memory (RAM)\u2022 Installed RAM: 16 GB\n\u2022 Usable RAM: 15.7 GB\n\ud83d\udcbe Storage\u2022 Primary Storage: SSD (Fast Performance) (Exact size depends on configuration)\n\ud83c\udfae Graphics\u2022 GPU: Intel UHD Graphics (Integrated)\n\ud83e\ude9f Operating System\u2022 OS: Windows 10 Pro\n\u2022 Version: 10.0.19045\n\ud83d\udd10 System Features\u2022 BIOS Mode: UEFI\n\u2022 Virtualization: Enabled\n\u2022 Secure Boot: Off"
+				}
+			],
+			"plus_code": "7JJM79R7+W83",
+			"altitude_m": null,
+			"accuracy_m": 3.5
+		},
+		{
+			"id": "cvr_g_scene21",
+			"label": "L-103 Cloud Lab (21)",
+			"building_id": "cvr",
+			"floor": 0,
+			"node_type": "corridor",
+			"lat": 22.29226,
+			"lon": 73.36328,
+			"category": "Academic",
+			"description": "CV Raman Ground \u2022 L-103 Cloud Computing Lab",
+			"is_destination": false,
+			"is_indoor": true,
+			"verified": true,
+			"indoor_xy": [
+				75.0,
+				39.67
+			],
+			"pano_file": "cvr_g/scene21.webp",
+			"pano_yaw_offset": -90.0,
+			"source_scene": "scene21",
+			"plus_code": "7JJM79R7+W82",
+			"altitude_m": null,
+			"accuracy_m": 3.5
+		},
+		{
+			"id": "cvr_g_scene22",
+			"label": "L-103 Cloud Lab (22)",
+			"building_id": "cvr",
+			"floor": 0,
+			"node_type": "corridor",
+			"lat": 22.29226,
+			"lon": 73.363264,
+			"category": "Academic",
+			"description": "CV Raman Ground \u2022 L-103 Cloud Computing Lab",
+			"is_destination": false,
+			"is_indoor": true,
+			"verified": true,
+			"indoor_xy": [
+				73.0,
+				39.67
+			],
+			"pano_file": "cvr_g/scene22.webp",
+			"pano_yaw_offset": -90.0,
+			"source_scene": "scene22",
+			"plus_code": "7JJM79R7+W82",
+			"altitude_m": null,
+			"accuracy_m": 3.5
+		},
+		{
+			"id": "cvr_g_scene23",
+			"label": "L-104 Cyber Security Lab",
+			"building_id": "cvr",
+			"floor": 0,
+			"node_type": "room",
+			"lat": 22.29226,
+			"lon": 73.363313,
+			"category": "Academic",
+			"description": "Cyber Security laboratory",
+			"is_destination": true,
+			"is_indoor": true,
+			"verified": true,
+			"indoor_xy": [
+				79.0,
+				39.67
+			],
+			"pano_file": "cvr_g/scene23.webp",
+			"pano_yaw_offset": 135.0,
+			"source_scene": "scene23",
+			"info_notes": [
+				{
+					"title": "PC INFORMATION",
+					"description": "PC INFORMATION\n\ud83d\udda5\ufe0f Device Details\u2022 Model: HP High Performance Workstation\n\u2022 System Type: 64-bit (x64-based PC)\n\u2022 Manufacturer: HP\n\u2699\ufe0f Processor\u2022 Current CPU: Intel Core i9-14900 (14th Gen)\n\u2022 Cores/Threads: 24 Cores / 32 Threads\n\u2022 Base Speed: 2.0 GHz\n\ud83e\udde0 Memory (RAM)\u2022 Installed RAM: 32 GB\n\u2022 Usable RAM: 31.8 GB\n\ud83d\udcbe Storage\u2022 Primary Storage: 1 TB NVMe SSD\n\ud83c\udfae Graphics\u2022 GPU: Dedicated High-Performance GPU\n\ud83e\ude9f Operating System\u2022 OS: Windows 11 Pro\n\ud83d\udd10 System Features\u2022 BIOS Mode: UEFI\n\u2022 Virtualization: Enabled\n\u2022 Secure Boot: On\n\ud83c\udfaf PERFORMANCE STATUS\u2022 \u2705 Current System: Ultra Performance (Best for AI / heavy tasks)"
+				}
+			],
+			"plus_code": "7JJM79R7+W84",
+			"altitude_m": null,
+			"accuracy_m": 3.5
+		},
+		{
+			"id": "cvr_g_scene24",
+			"label": "L-104 Cyber Security Lab (24)",
+			"building_id": "cvr",
+			"floor": 0,
+			"node_type": "corridor",
+			"lat": 22.292255,
+			"lon": 73.363321,
+			"category": "Academic",
+			"description": "CV Raman Ground \u2022 L-104 CYBAR SECURITY LAB",
+			"is_destination": false,
+			"is_indoor": true,
+			"verified": true,
+			"indoor_xy": [
+				80.0,
+				40.28
+			],
+			"pano_file": "cvr_g/scene24.webp",
+			"pano_yaw_offset": 90.0,
+			"source_scene": "scene24",
+			"plus_code": "7JJM79R7+W84",
+			"altitude_m": null,
+			"accuracy_m": 3.5
+		},
+		{
+			"id": "cvr_g_scene25",
+			"label": "L-104 Cyber Security Lab (25)",
+			"building_id": "cvr",
+			"floor": 0,
+			"node_type": "corridor",
+			"lat": 22.292255,
+			"lon": 73.363338,
+			"category": "Academic",
+			"description": "CV Raman Ground \u2022 L-104 CYBAR SECURITY LAB",
+			"is_destination": false,
+			"is_indoor": true,
+			"verified": true,
+			"indoor_xy": [
+				82.0,
+				40.28
+			],
+			"pano_file": "cvr_g/scene25.webp",
+			"pano_yaw_offset": 90.0,
+			"source_scene": "scene25",
+			"plus_code": "7JJM79R7+W84",
+			"altitude_m": null,
+			"accuracy_m": 3.5
+		},
+		{
+			"id": "cvr_g_scene26",
+			"label": "Apple Training Center (26)",
+			"building_id": "cvr",
+			"floor": 0,
+			"node_type": "corridor",
+			"lat": 22.292335,
+			"lon": 73.363222,
+			"category": "Academic",
+			"description": "CV Raman Ground \u2022 APPLE AUTHORIZED TRAINING CENTER",
+			"is_destination": false,
+			"is_indoor": true,
+			"verified": true,
+			"indoor_xy": [
+				68.0,
+				29.91
+			],
+			"pano_file": "cvr_g/scene26.webp",
+			"pano_yaw_offset": -90.0,
+			"source_scene": "scene26",
+			"info_notes": [
+				{
+					"title": "MacBook Pro",
+					"description": "MacBook Pro\n\u2022 Display: 13.3-inch or 14-inch Liquid Retina XDR display with ProMotion (up to 120Hz)\n\u2022 Chip: Apple M1 / M1 Pro / M2 chip with high-performance CPU and GPU cores\n\u2022 Memory: 8GB to 32GB unified memory for seamless multitasking\n\u2022 Storage: 256GB to 2TB SSD for fast read/write speeds\n\u2022 Features: MagSafe charging, Thunderbolt ports, Magic Keyboard with Touch ID, studio-quality three-mic array, up to 20 hours battery life\n\u2022 Use in Lab: Portable development machine for building and testing Apple ecosystem apps, on-the-go coding with Xcode, Swift Playgrounds, and running macOS/iOS simulators"
+				},
+				{
+					"title": "iPad Pro 6th Generation (12.9-inch)",
+					"description": "iPad Pro 6th Generation (12.9-inch)\n\u2022 Display: 12.9-inch Liquid Retina XDR display with ProMotion (120Hz), P3 wide color, and True Tone\n\u2022 Chip: Apple M2 chip with 8-core CPU and 10-core GPU\n\u2022 Memory: 8GB or 16GB unified memory\n\u2022 Storage: Available in 128GB, 256GB, 512GB, 1TB, and 2TB\n\u2022 Features: Face ID, LiDAR Scanner, 12MP Wide + 10MP Ultra Wide rear cameras, Thunderbolt/USB 4 port, Apple Pencil (2nd gen) support, Magic Keyboard compatible\n\u2022 Use in Lab: Used for Swift Playgrounds development, ARKit augmented reality prototyping with LiDAR, iPadOS app testing, and interactive UI design with Apple Pencil"
+				},
+				{
+					"title": "iPad 10th Generation",
+					"description": "iPad 10th Generation\n\u2022 Display: 10.9-inch Liquid Retina display with True Tone and 500 nits brightness\n\u2022 Chip: A14 Bionic chip with 6-core CPU and 4-core GPU\n\u2022 Storage: Available in 64GB and 256GB\n\u2022 Features: Touch ID on top button, 12MP rear camera, 12MP Ultra Wide front camera with Center Stage, USB-C connector, Wi-Fi 6, Apple Pencil (1st gen with USB-C adapter) support\n\u2022 Use in Lab: Entry-level device for learning iPadOS app development, testing responsive UI layouts, Swift Playgrounds coding, and exploring basic AR experiences with ARKit"
+				}
+			],
+			"plus_code": "7JJM79R7+W7Q",
+			"altitude_m": null,
+			"accuracy_m": 3.5
+		},
+		{
+			"id": "cvr_g_scene27",
+			"label": "Apple Training Center (27)",
+			"building_id": "cvr",
+			"floor": 0,
+			"node_type": "corridor",
+			"lat": 22.292353,
+			"lon": 73.363222,
+			"category": "Academic",
+			"description": "CV Raman Ground \u2022 APPLE AUTHORIZED TRAINING CENTER",
+			"is_destination": false,
+			"is_indoor": true,
+			"verified": true,
+			"indoor_xy": [
+				68.0,
+				27.47
+			],
+			"pano_file": "cvr_g/scene27.webp",
+			"pano_yaw_offset": -170.0,
+			"source_scene": "scene27",
+			"plus_code": "7JJM79R7+W7X",
+			"altitude_m": null,
+			"accuracy_m": 3.5
+		},
+		{
+			"id": "cvr_g_scene28",
+			"label": "Apple Training Center (28)",
+			"building_id": "cvr",
+			"floor": 0,
+			"node_type": "corridor",
+			"lat": 22.292474,
+			"lon": 73.363379,
+			"category": "Academic",
+			"description": "CV Raman Ground \u2022 APPLE AUTHORIZED TRAINING CENTER",
+			"is_destination": false,
+			"is_indoor": true,
+			"verified": true,
+			"indoor_xy": [
+				87.0,
+				11.6
+			],
+			"pano_file": "cvr_g/scene28.webp",
+			"pano_yaw_offset": -137.7,
+			"source_scene": "scene28",
+			"plus_code": "7JJM79R7+X9J",
+			"altitude_m": null,
+			"accuracy_m": 3.5
+		},
+		{
+			"id": "cvr_g_scene29",
+			"label": "Network Lab Junction (29)",
+			"building_id": "cvr",
+			"floor": 0,
+			"node_type": "corridor",
+			"lat": 22.29239,
+			"lon": 73.363247,
+			"category": "Academic",
+			"description": "CV Raman Ground \u2022 Network Architecture LAB",
+			"is_destination": false,
+			"is_indoor": true,
+			"verified": true,
+			"indoor_xy": [
+				71.0,
+				22.58
+			],
+			"pano_file": "cvr_g/scene29.webp",
+			"pano_yaw_offset": 76.0,
+			"source_scene": "scene29",
+			"info_notes": [
+				{
+					"title": "L-108 Network Architecture Lab",
+					"description": "Purpose\n\u2022 Hands-on learning in network design and configuration\n\u2022 Real-world network scenario simulation\n\u2022 Network planning, implementation, and optimization\nKey Equipment\n\u2022 Advanced routers and managed switches\n\u2022 Enterprise-grade servers\n\u2022 Network analysis and monitoring tools\n\u2022 Security testing platforms\nSkills Developed\n\u2022 Network topology design and implementation\n\u2022 Configuration and troubleshooting\n\u2022 Network security and analysis\n\u2022 IT infrastructure management"
+				}
+			],
+			"plus_code": "7JJM79R7+X75",
+			"altitude_m": null,
+			"accuracy_m": 3.5
+		},
+		{
+			"id": "cvr_g_scene30",
+			"label": "L-107 XR & Game Lab (30)",
+			"building_id": "cvr",
+			"floor": 0,
+			"node_type": "corridor",
+			"lat": 22.292395,
+			"lon": 73.36328,
+			"category": "Academic",
+			"description": "CV Raman Ground \u2022 L-107 EXTENDED REALITY & GAME DEVELOPMENT LAB",
+			"is_destination": false,
+			"is_indoor": true,
+			"verified": true,
+			"indoor_xy": [
+				75.0,
+				21.97
+			],
+			"pano_file": "cvr_g/scene30.webp",
+			"pano_yaw_offset": 63.4,
+			"source_scene": "scene30",
+			"plus_code": "7JJM79R7+X82",
+			"altitude_m": null,
+			"accuracy_m": 3.5
+		},
+		{
+			"id": "cvr_g_scene31",
+			"label": "L-107 Extended Reality & Game Dev Lab",
+			"building_id": "cvr",
+			"floor": 0,
+			"node_type": "room",
+			"lat": 22.2924,
+			"lon": 73.363297,
+			"category": "Academic",
+			"description": "AR/VR, HoloLens & Game Dev Lab",
+			"is_destination": true,
+			"is_indoor": true,
+			"verified": true,
+			"indoor_xy": [
+				77.0,
+				21.36
+			],
+			"pano_file": "cvr_g/scene31.webp",
+			"pano_yaw_offset": -21.6,
+			"source_scene": "scene31",
+			"info_notes": [
+				{
+					"title": "L-106 IOT Lab",
+					"description": "L-106 IOT Lab\nThe Internet of Things (IoT) Lab is a dedicated workspace for hands-on learning, prototyping, and research in smart device technology and connected systems.\n\ud83d\udd39 Key Components\u2022 Microcontrollers & SBCs: Equipped with various Arduino boards and Raspberry Pi single-board computers for edge processing.\n\u2022 Sensors & Actuators: A wide array of environmental, motion, and biometric sensors alongside motors and relays for physical computing.\n\u2022 Smart Device Prototyping: Breadboards, components, and tools for building custom IoT hardware solutions.\n\ud83d\udd39 Applications & Learning\u2022 IoT Development: Programming connected devices and building smart ecosystems.\n\u2022 Embedded Systems: Hands-on experience with embedded C/C++ and Python programming on edge devices.\n\u2022 Data Collection & Cloud: Integrating s"
+				},
+				{
+					"title": "L-107 Extended Reality & Game Development Lab",
+					"description": "L-107 Extended Reality & Game Development Lab\nThe Extended Reality & Game Development Lab is a specialized facility designed for hands-on learning and research in Virtual Reality (VR), Augmented Reality (AR), and Mixed Reality (MR).\n\ud83d\udd39 Key Infrastructure\u2022 Advanced XR Devices: Equipped with Microsoft HoloLens, Meta VR headsets, and other immersive wearables.\n\u2022 High-Performance Systems: Powerful workstations optimized for real-time game development and interactive simulations.\n\u2022 Development Tools: Software and platforms for creating immersive applications, including Unity and Unreal game engines.\n\ud83d\udd39 Focus Areas\u2022 Real-time Game Development: Creating interactive games and immersive media.\n\u2022 3D Visualization & Simulations: Building virtual walkthroughs and professional training simulations.\n\u2022 XR "
+				}
+			],
+			"plus_code": "7JJM79R7+X87",
+			"altitude_m": null,
+			"accuracy_m": 3.5
+		},
+		{
+			"id": "cvr_g_scene32",
+			"label": "L-107 XR & Game Lab (32)",
+			"building_id": "cvr",
+			"floor": 0,
+			"node_type": "corridor",
+			"lat": 22.292423,
+			"lon": 73.36328,
+			"category": "Academic",
+			"description": "CV Raman Ground \u2022 L-107 EXTENDED REALITY & GAME DEVELOPMENT LAB",
+			"is_destination": false,
+			"is_indoor": true,
+			"verified": true,
+			"indoor_xy": [
+				75.0,
+				18.31
+			],
+			"pano_file": "cvr_g/scene32.webp",
+			"pano_yaw_offset": -111.8,
+			"source_scene": "scene32",
+			"info_notes": [
+				{
+					"title": "VR Headsets",
+					"description": "Meta Quest VR Headset\nMeta Quest headsets are fully immersive virtual reality (VR) devices designed to transport users into highly realistic digital environments without the need for external trackers or cables.\n\ud83d\udd39 Key Features\u2022 Standalone Operation: Fully untethered experience with built-in processing, no PC required.\n\u2022 High-Resolution Displays: Crystal clear optics with high refresh rates for smooth visuals.\n\u2022 Inside-Out Tracking: Advanced sensors accurately track movement and spatial positioning in real-time.\n\u2022 Intuitive Controllers: Motion-tracked Touch controllers provide natural hand presence and interaction.\n\u2022 Spatial Audio: Integrated positional audio for immersive soundscapes.\n\ud83d\udd39 Applications\u2022 Gaming & Entertainment: Immersive 3D gaming, virtual cinema, and interactive media.\n\u2022 Deve"
+				},
+				{
+					"title": "Hololens",
+					"description": "Microsoft HoloLens\nMicrosoft HoloLens is an advanced mixed reality (MR) smartglasses headset that seamlessly blends digital holograms with the real world, allowing users to see and interact with virtual 3D objects while remaining fully aware of their physical surroundings.\n\ud83d\udd39 Key Features\u2022 Mixed Reality Interaction: Anchors holographic objects perfectly within the physical environment.\n\u2022 Hands-Free Control: Advanced gesture recognition, voice commands, and eye tracking for intuitive navigation.\n\u2022 Spatial Mapping: Real-time environmental scanning to understand surfaces and obstacles.\n\u2022 Untethered Design: Self-contained holographic computer, requiring no wires or external cameras.\n\u2022 Enterprise-Grade Security: Built-in protections including iris recognition.\n\ud83d\udd39 Applications\u2022 Education & Researc"
+				},
+				{
+					"title": "Holoboard",
+					"description": "Holoboard AR Headset\nHoloBoard is a next-generation augmented reality (AR) wearable device designed to seamlessly blend digital content with the real world. It features a sleek, futuristic headset with a transparent visor that projects high-quality holographic visuals directly into the user\u2019s field of view.\n\ud83d\udd39 Key Features\u2022 Immersive AR Experience: Displays 3D holograms, interactive interfaces, and real-time data overlays.\n\u2022 Lightweight & Ergonomic Design: Built for comfort during extended use, with an adjustable headband.\n\u2022 Gesture & Controller Support: Can be operated using hand gestures or a compact handheld controller.\n\u2022 High-Resolution Optics: Ensures clear and sharp visuals with minimal distortion.\n\u2022 Real-Time Interaction: Allows users to interact with virtual objects as if they exist"
+				},
+				{
+					"title": "Irusu VR Player",
+					"description": "Irusu VR Player\nThe Irusu VR Player is a mobile virtual reality headset designed to transform smartphones into immersive VR devices.\n\ud83d\udd39 Key Features\u2022 Universal Compatibility: Supports a wide range of iOS and Android smartphones.\n\u2022 HD Optical Lenses: Features fully adjustable lenses for focus and interpupillary distance (IPD) to reduce eye strain.\n\u2022 Ergonomic Build: Equipped with breathable face padding and an adjustable three-way head strap for maximum comfort.\n\u2022 Interactive Controls: Designed with easy navigation for mobile VR apps.\n\ud83d\udd39 Applications\u2022 Entertainment: Watch 360-degree videos, 3D movies, and play mobile VR games.\n\u2022 Virtual Tours: Experience interactive educational content and virtual travel."
+				},
+				{
+					"title": "PC INFORMATION",
+					"description": "PC INFORMATION\n\ud83d\udda5\ufe0f Device Details\u2022 Model: HP High Performance Workstation\n\u2022 System Type: 64-bit (x64-based PC)\n\u2022 Manufacturer: HP\n\u2699\ufe0f Processor\u2022 Current CPU: Intel Core i9-14900 (14th Gen)\n\u2022 Cores/Threads: 24 Cores / 32 Threads\n\u2022 Base Speed: 2.0 GHz\n\ud83e\udde0 Memory (RAM)\u2022 Installed RAM: 32 GB\n\u2022 Usable RAM: 31.8 GB\n\ud83d\udcbe Storage\u2022 Primary Storage: 1 TB NVMe SSD\n\ud83c\udfae Graphics\u2022 GPU: Dedicated High-Performance GPU\n\ud83e\ude9f Operating System\u2022 OS: Windows 11 Pro\n\ud83d\udd10 System Features\u2022 BIOS Mode: UEFI\n\u2022 Virtualization: Enabled\n\u2022 Secure Boot: On\n\ud83c\udfaf PERFORMANCE STATUS\u2022 \u2705 Current System: Ultra Performance (Best for AI / heavy tasks)"
+				}
+			],
+			"plus_code": "7JJM79R7+X86",
+			"altitude_m": null,
+			"accuracy_m": 3.5
+		},
+		{
+			"id": "cvr_g_scene33",
+			"label": "L-107 XR & Game Lab (33)",
+			"building_id": "cvr",
+			"floor": 0,
+			"node_type": "corridor",
+			"lat": 22.292423,
+			"lon": 73.363272,
+			"category": "Academic",
+			"description": "CV Raman Ground \u2022 L-107 EXTENDED REALITY & GAME DEVELOPMENT LAB",
+			"is_destination": false,
+			"is_indoor": true,
+			"verified": true,
+			"indoor_xy": [
+				74.0,
+				18.31
+			],
+			"pano_file": "cvr_g/scene33.webp",
+			"pano_yaw_offset": -90.0,
+			"source_scene": "scene33",
+			"plus_code": "7JJM79R7+X86",
+			"altitude_m": null,
+			"accuracy_m": 3.5
+		},
+		{
+			"id": "cvr_g_scene34",
+			"label": "L-107 XR & Game Lab (34)",
+			"building_id": "cvr",
+			"floor": 0,
+			"node_type": "corridor",
+			"lat": 22.292423,
+			"lon": 73.363255,
+			"category": "Academic",
+			"description": "CV Raman Ground \u2022 L-107 EXTENDED REALITY & GAME DEVELOPMENT LAB",
+			"is_destination": false,
+			"is_indoor": true,
+			"verified": true,
+			"indoor_xy": [
+				72.0,
+				18.31
+			],
+			"pano_file": "cvr_g/scene34.webp",
+			"pano_yaw_offset": 88.0,
+			"source_scene": "scene34",
+			"plus_code": "7JJM79R7+X86",
+			"altitude_m": null,
+			"accuracy_m": 3.5
+		},
+		{
+			"id": "cvr_g_scene35",
+			"label": "L-106 IoT Lab (35)",
+			"building_id": "cvr",
+			"floor": 0,
+			"node_type": "corridor",
+			"lat": 22.292428,
+			"lon": 73.363297,
+			"category": "Academic",
+			"description": "CV Raman Ground \u2022 L-106 INTERNET OF THINGS INNOVATION LAB",
+			"is_destination": false,
+			"is_indoor": true,
+			"verified": true,
+			"indoor_xy": [
+				77.0,
+				17.7
+			],
+			"pano_file": "cvr_g/scene35.webp",
+			"pano_yaw_offset": 61.4,
+			"source_scene": "scene35",
+			"plus_code": "7JJM79R7+X8F",
+			"altitude_m": null,
+			"accuracy_m": 3.5
+		},
+		{
+			"id": "cvr_g_scene36",
+			"label": "L-106 IoT Innovation Lab",
+			"building_id": "cvr",
+			"floor": 0,
+			"node_type": "room",
+			"lat": 22.292432,
+			"lon": 73.363313,
+			"category": "Academic",
+			"description": "Internet of Things boards & sensors lab",
+			"is_destination": true,
+			"is_indoor": true,
+			"verified": true,
+			"indoor_xy": [
+				79.0,
+				17.09
+			],
+			"pano_file": "cvr_g/scene36.webp",
+			"pano_yaw_offset": 61.4,
+			"source_scene": "scene36",
+			"info_notes": [
+				{
+					"title": "PC INFORMATION",
+					"description": "PC INFORMATION\n\ud83d\udda5\ufe0f Device Details\u2022 Model: HP High Performance Workstation\n\u2022 System Type: 64-bit (x64-based PC)\n\u2022 Manufacturer: HP\n\u2699\ufe0f Processor\u2022 Current CPU: Intel Core i9-14900 (14th Gen)\n\u2022 Cores/Threads: 24 Cores / 32 Threads\n\u2022 Base Speed: 2.0 GHz\n\ud83e\udde0 Memory (RAM)\u2022 Installed RAM: 32 GB\n\u2022 Usable RAM: 31.8 GB\n\ud83d\udcbe Storage\u2022 Primary Storage: 1 TB NVMe SSD\n\ud83c\udfae Graphics\u2022 GPU: Dedicated High-Performance GPU\n\ud83e\ude9f Operating System\u2022 OS: Windows 11 Pro\n\ud83d\udd10 System Features\u2022 BIOS Mode: UEFI\n\u2022 Virtualization: Enabled\n\u2022 Secure Boot: On\n\ud83c\udfaf PERFORMANCE STATUS\u2022 \u2705 Current System: Ultra Performance (Best for AI / heavy tasks)"
+				},
+				{
+					"title": "ARM7 LPC2148 Development Board",
+					"description": "ARM7 LPC2148 Development Board\n\u2022 Processor: NXP LPC2148 \u2013 32-bit ARM7TDMI-S microcontroller running at up to 60 MHz\n\u2022 Memory: 512KB on-chip Flash, 32KB+8KB SRAM\n\u2022 Peripherals: Two 10-bit ADCs, one 10-bit DAC, two UARTs, SPI, I2C, USB 2.0 Full Speed, PWM, and real-time clock\n\u2022 GPIO: Up to 45 general-purpose I/O pins with configurable pull-up/pull-down\n\u2022 Features: In-System Programming (ISP) and In-Application Programming (IAP), JTAG debugging support, Vectored Interrupt Controller (VIC), supports embedded C and assembly programming\n\u2022 Use in Lab: Used for learning embedded C programming, real-time operating systems (RTOS), interfacing sensors and actuators, and building IoT edge devices with ARM architecture"
+				},
+				{
+					"title": "Raspberry Pi",
+					"description": "Raspberry Pi\n\u2022 Type: Single-board computer (SBC)\n\u2022 Processor: Quad-core ARM Cortex-A72 (64-bit) @ 1.5GHz\n\u2022 Memory: 4GB LPDDR4 SDRAM\n\u2022 Storage: MicroSD card slot (up to 256GB)\n\u2022 Connectivity: Gigabit Ethernet, dual-band 802.11ac Wi-Fi, Bluetooth 5.0, 2\u00d7 USB 3.0, 2\u00d7 USB 2.0\n\u2022 Features: 40-pin GPIO header, dual micro-HDMI ports (up to 4K resolution), CSI camera port, DSI display port, hardware video decoding\n\u2022 Use in Lab: Used as a low-cost IoT gateway, edge computing platform, machine learning inference engine, and for building custom embedded systems and robotics projects"
+				},
+				{
+					"title": "ATmega328 Development Board",
+					"description": "ATmega328 Development Board\n\u2022 Processor: Atmel ATmega328P \u2013 8-bit AVR RISC-based microcontroller @ 16 MHz\n\u2022 Memory: 32KB Flash, 2KB SRAM, 1KB EEPROM\n\u2022 I/O Pins: 23 programmable I/O lines with 6 ADC channels (10-bit resolution)\n\u2022 Communication: USART, SPI, and I2C (TWI) serial interfaces\n\u2022 Features: Low-power modes, watchdog timer, on-chip analog comparator, external/internal interrupts, PWM output, Arduino IDE compatible\n\u2022 Use in Lab: Core microcontroller for learning embedded programming, sensor interfacing, timer/counter operations, and serial communication protocols in IoT applications"
+				},
+				{
+					"title": "Arduino Uno",
+					"description": "Arduino Uno\n\u2022 Microcontroller: ATmega328P @ 16 MHz clock speed\n\u2022 Operating Voltage: 5V (input 7\u201312V recommended)\n\u2022 I/O Pins: 14 digital I/O pins (6 PWM), 6 analog input pins\n\u2022 Memory: 32KB Flash, 2KB SRAM, 1KB EEPROM\n\u2022 Communication: UART, SPI, I2C; USB Type-B for programming\n\u2022 Features: Open-source platform, extensive library support, compatible with hundreds of shields and sensors, Arduino IDE for easy programming\n\u2022 Use in Lab: Entry-level board for IoT projects \u2013 reading sensor data, controlling actuators, building smart systems, and prototyping connected devices with Wi-Fi/Bluetooth modules"
+				},
+				{
+					"title": "Ultrasonic Distance Sensor (HC-SR04)",
+					"description": "Ultrasonic Distance Sensor (HC-SR04)\n\u2022 Type: Non-contact distance measurement sensor using ultrasonic sound waves\n\u2022 Range: 2 cm to 400 cm with accuracy of \u00b13 mm\n\u2022 Operating Voltage: 5V DC, 15 mA operating current\n\u2022 Frequency: 40 kHz ultrasonic transducer\n\u2022 Pins: VCC, Trigger, Echo, GND \u2013 easy 4-pin interface\n\u2022 Features: Measures distance by sending a trigger pulse and timing the echo return; works with Arduino, Raspberry Pi, ESP32 platforms\n\u2022 Use in Lab: Used in obstacle detection, parking assist systems, liquid level monitoring, and robotics navigation projects"
+				},
+				{
+					"title": "Buzzer",
+					"description": "Buzzer\n\u2022 Type: Active/Passive piezoelectric buzzer with built-in driver circuit\n\u2022 Operating Voltage: 3.3V to 5V DC\n\u2022 Sound Output: 85 dB at 10 cm distance, fixed or variable frequency tone\n\u2022 Interface: 2-pin or 3-pin digital interface (VCC, GND, Signal)\n\u2022 Features: Active buzzer produces fixed tone on power; passive buzzer can generate different frequencies using PWM signals for melodies and alarms\n\u2022 Use in Lab: Used as audio feedback in IoT alert systems, security alarms, timer notifications, and smart home automation projects"
+				},
+				{
+					"title": "Relay",
+					"description": "Relay\n\u2022 Type: Electromagnetic relay with optocoupler isolation\n\u2022 Channels: Single or multi-channel (1/2/4/8 channel variants)\n\u2022 Switching Capacity: 10A @ 250V AC / 10A @ 30V DC\n\u2022 Control Voltage: 3.3V or 5V logic-level trigger input\n\u2022 Features: LED indicators for relay status, normally open (NO) and normally closed (NC) contacts, screw terminal outputs for high-voltage connections\n\u2022 Use in Lab: Used for controlling high-power devices (lights, fans, motors, appliances) from low-power microcontrollers in home automation and industrial IoT projects"
+				},
+				{
+					"title": "DHT11 Temperature & Humidity Sensor",
+					"description": "DHT11 Temperature & Humidity Sensor\n\u2022 Type: Digital temperature and humidity sensor with single-wire serial interface\n\u2022 Temperature Range: 0\u00b0C to 50\u00b0C with \u00b12\u00b0C accuracy\n\u2022 Humidity Range: 20% to 90% RH with \u00b15% RH accuracy\n\u2022 Operating Voltage: 3.3V to 5.5V DC, low power consumption\n\u2022 Interface: Single-bus digital signal output via 3-pin or 4-pin connector (VCC, DATA, GND)\n\u2022 Features: Built-in 8-bit microcontroller for calibrated digital output, 1 Hz sampling rate, compact form factor, no external components required\n\u2022 Use in Lab: Used in weather stations, greenhouse monitoring, HVAC control systems, indoor air quality tracking, and IoT-based environmental data logging projects"
+				},
+				{
+					"title": "ESP8266 Wi-Fi Module",
+					"description": "ESP8266 Wi-Fi Module\n\u2022 Processor: Tensilica L106 32-bit RISC processor @ 80/160 MHz\n\u2022 Connectivity: IEEE 802.11 b/g/n Wi-Fi with WPA/WPA2 security\n\u2022 Memory: 64KB instruction RAM, 96KB data RAM, external Flash up to 16MB\n\u2022 GPIO: Up to 17 GPIO pins with PWM, I2C, SPI, UART, and 1 ADC (10-bit)\n\u2022 Operating Voltage: 3.3V with low-power deep sleep mode (~20 \u00b5A)\n\u2022 Features: Integrated TCP/IP stack, supports AT commands and Arduino IDE programming, OTA firmware updates\n\u2022 Use in Lab: Used for adding Wi-Fi connectivity to IoT projects, building web servers, connecting sensors to cloud platforms (ThingSpeak, Blynk, Firebase), and MQTT-based communication"
+				},
+				{
+					"title": "ESP32 Microcontroller",
+					"description": "ESP32 Microcontroller\n\u2022 Processor: Xtensa dual-core 32-bit LX6 @ 240 MHz with ultra-low-power co-processor\n\u2022 Connectivity: Wi-Fi 802.11 b/g/n + Bluetooth 4.2 / BLE\n\u2022 Memory: 520KB SRAM, 448KB ROM, external Flash up to 16MB\n\u2022 GPIO: 34 programmable GPIOs with 18 ADC channels (12-bit), 2 DAC channels, 16 PWM, touch sensors\n\u2022 Interfaces: SPI, I2C, I2S, UART, CAN, Ethernet MAC, SD card interface\n\u2022 Features: Hall sensor, temperature sensor, hardware encryption (AES, SHA, RSA), deep sleep mode (~10 \u00b5A), over-the-air (OTA) updates\n\u2022 Use in Lab: Advanced IoT development platform for smart home systems, wearables, mesh networking, BLE beacons, and industrial IoT applications with dual wireless connectivity"
+				},
+				{
+					"title": "Gas Sensor (MQ Series)",
+					"description": "Gas Sensor (MQ Series)\n\u2022 Type: Semiconductor metal oxide gas sensor (MQ-2 / MQ-5 / MQ-7 / MQ-135 variants)\n\u2022 Detection: LPG, methane, smoke, carbon monoxide, ammonia, benzene, alcohol, and air quality depending on model\n\u2022 Operating Voltage: 5V DC with onboard heater element\n\u2022 Output: Analog voltage output proportional to gas concentration + digital output via comparator with adjustable threshold (potentiometer)\n\u2022 Features: Fast response time, high sensitivity, long lifespan, simple 4-pin interface (VCC, GND, Analog Out, Digital Out)\n\u2022 Use in Lab: Used in gas leak detection systems, air quality monitoring, industrial safety alarms, and smart kitchen safety IoT projects"
+				},
+				{
+					"title": "Potentiometer",
+					"description": "Potentiometer\n\u2022 Type: Variable resistor (3-terminal) \u2013 rotary or linear taper\n\u2022 Resistance Range: Available in 1K\u03a9, 10K\u03a9, 50K\u03a9, 100K\u03a9 values\n\u2022 Power Rating: Typically 0.1W to 0.5W\n\u2022 Interface: 3 pins \u2013 two end terminals connected across a resistive element and one wiper terminal providing variable voltage\n\u2022 Features: Provides proportional analog voltage output based on shaft rotation angle (0\u00b0 to 270\u00b0), used as voltage divider\n\u2022 Use in Lab: Used for analog input experiments, volume/brightness control, servo motor angle control, ADC calibration, and as a user-input device in IoT prototyping"
+				},
+				{
+					"title": "Raspberry Pi",
+					"description": "Raspberry Pi\n\u2022 Processor: Broadcom BCM2711 quad-core Cortex-A72 (ARM v8) 64-bit SoC @ 1.8 GHz (Raspberry Pi 4 Model B)\n\u2022 Memory: Available in 2GB, 4GB, or 8GB LPDDR4 RAM\n\u2022 Connectivity: Dual-band 2.4 GHz / 5 GHz Wi-Fi, Bluetooth 5.0, Gigabit Ethernet, 2\u00d7 USB 3.0, 2\u00d7 USB 2.0\n\u2022 GPIO: 40-pin GPIO header for interfacing sensors, motors, LEDs, and other peripherals\n\u2022 Display: Dual micro-HDMI outputs supporting up to 4K resolution\n\u2022 Features: Runs Linux-based OS (Raspberry Pi OS), supports Python, C/C++, Node.js, and Java; microSD card for storage\n\u2022 Use in Lab: Used for IoT prototyping, home automation projects, edge computing, server hosting, and integrating with cloud platforms like AWS IoT and Google Cloud IoT"
+				},
+				{
+					"title": "Motor Driver (L298N)",
+					"description": "Motor Driver (L298N)\n\u2022 Type: Dual H-Bridge DC motor driver for bidirectional motor control\n\u2022 Voltage: Motor supply 5V to 35V, logic supply 5V\n\u2022 Current: Up to 2A per channel (L298N) with peak current of 3A\n\u2022 Channels: 2 DC motors or 1 stepper motor\n\u2022 Control Pins: Enable (PWM speed control), IN1/IN2 and IN3/IN4 (direction control)\n\u2022 Features: Onboard 5V regulator, heat sink for thermal management, LED indicators for motor status\n\u2022 Use in Lab: Used in robotics projects, smart vehicles, conveyor belt systems, and IoT-controlled motor applications for speed and direction control"
+				},
+				{
+					"title": "Intel General Purpose FPGA Development Board",
+					"description": "Intel General Purpose FPGA Development Board\n\u2022 FPGA: Intel (Altera) Cyclone series or MAX 10 FPGA with thousands of logic elements\n\u2022 Memory: Onboard SDRAM, Flash memory, and embedded memory blocks\n\u2022 I/O: Multiple GPIO headers, JTAG interface, USB-Blaster for programming\n\u2022 Interfaces: UART, SPI, I2C, ADC, VGA, 7-segment displays, switches, LEDs, push buttons\n\u2022 Features: Programmable using Verilog/VHDL with Intel Quartus Prime IDE, supports hardware description language debugging and simulation\n\u2022 Use in Lab: Used for digital logic design, custom hardware accelerators, real-time signal processing, and prototyping custom IoT processor architectures"
+				},
+				{
+					"title": "Microsoft Azure Sphere MT3620",
+					"description": "Microsoft Azure Sphere MT3620\n\u2022 Processor: MediaTek MT3620 \u2013 ARM Cortex-A7 @ 500 MHz (application core) + 2\u00d7 ARM Cortex-M4F (real-time cores)\n\u2022 Security: Microsoft Pluton security subsystem with hardware root of trust, certificate-based authentication, and secure boot\n\u2022 Connectivity: Dual-band Wi-Fi 802.11 a/b/g/n with built-in antenna\n\u2022 GPIO: Up to 72 GPIOs with ADC, UART, SPI, I2C, I2S, PWM\n\u2022 Features: Over-the-air (OTA) updates via Azure Sphere Security Service, 10+ year support lifecycle, end-to-end cloud security with Microsoft Azure IoT Hub\n\u2022 Use in Lab: Used for learning secure IoT development, building enterprise-grade connected devices with Azure cloud integration, and understanding hardware-level security in IoT ecosystems"
+				},
+				{
+					"title": "Raspberry Pi Development Kit",
+					"description": "Raspberry Pi Development Kit\n\u2022 Contents: Raspberry Pi board, official power supply (5V/3A USB-C), microSD card with pre-installed Raspberry Pi OS, official case, micro-HDMI cable, and GPIO reference card\n\u2022 Accessories: Breadboard, jumper wires, resistors, LEDs, push buttons, and sensor starter pack\n\u2022 Camera: Raspberry Pi Camera Module v2 (8MP Sony IMX219 sensor) included for computer vision projects\n\u2022 Features: Complete out-of-the-box kit for beginners and advanced users, includes documentation and project guides\n\u2022 Use in Lab: All-in-one kit for rapid IoT prototyping, computer vision applications, home automation, weather stations, and teaching Python/Linux fundamentals on embedded hardware"
+				},
+				{
+					"title": "Automatic Energy Meter Consumption Monitor",
+					"description": "Automatic Energy Meter Consumption Monitor\n\u2022 Type: IoT-based smart energy monitoring system (Mini Project)\n\u2022 Components: Current transformer (CT sensor), Arduino/ESP microcontroller, LCD display, Wi-Fi module, relay for load control\n\u2022 Measurements: Real-time voltage, current, power (watts), and energy consumption (kWh)\n\u2022 Communication: Wi-Fi-based data transmission to cloud dashboard for remote monitoring\n\u2022 Features: Automatic bill calculation, overload detection and alert, historical consumption data logging, energy-saving recommendations\n\u2022 Use in Lab: Demonstrates IoT application in smart grid and energy management \u2013 students learn sensor calibration, real-time data acquisition, cloud integration, and building practical smart home solutions"
+				},
+				{
+					"title": "Mini Project \u2013 IoT Demonstration",
+					"description": "Mini Project \u2013 IoT Demonstration\n\u2022 Type: Student-built IoT demonstration project showcasing sensor integration\n\u2022 Components: Microcontroller (Arduino/ESP32), multiple sensors (temperature, humidity, gas, motion), actuators (relay, buzzer, LED), power supply module\n\u2022 Communication: Wi-Fi/Bluetooth connectivity with cloud platform integration (ThingSpeak/Blynk/Firebase)\n\u2022 Display: LCD/OLED screen for local data display\n\u2022 Features: Real-time sensor data monitoring, threshold-based alerts, mobile app control, data visualization dashboard\n\u2022 Use in Lab: Showcases end-to-end IoT system design from sensor interfacing to cloud data analytics \u2013 demonstrates the complete IoT development lifecycle including hardware assembly, firmware programming, and cloud deployment"
+				},
+				{
+					"title": "8085 Microprocessor Kit",
+					"description": "8085 Microprocessor Kit\n\u2022 Processor: Intel 8085A \u2013 8-bit microprocessor @ 3 MHz / 5 MHz clock\n\u2022 Memory: 32KB ROM (monitor program) + 32KB RAM for user programs\n\u2022 I/O: 8255 PPI (Programmable Peripheral Interface), 8253 PIT (Programmable Interval Timer), 8259 PIC (Programmable Interrupt Controller), 8251 USART\n\u2022 Interface: Hex keypad for program entry, 6-digit seven-segment LED display for address/data, RS-232 serial port for PC communication\n\u2022 Instruction Set: 74 instructions \u2013 data transfer, arithmetic, logical, branching, and machine control operations\n\u2022 Features: Single-step execution, breakpoint debugging, memory examine/modify functions\n\u2022 Use in Lab: Foundational tool for learning microprocessor architecture, assembly language programming, hardware interrupt handling, and understanding"
+				},
+				{
+					"title": "Mini Project 2 \u2013 Automatic Door Opener",
+					"description": "Mini Project 2 \u2013 Automatic Door Opener\n\u2022 Type: IoT-based contactless automatic door system (Student Mini Project)\n\u2022 Components: PIR motion sensor / ultrasonic sensor, servo motor / DC motor with driver, Arduino / ESP32 microcontroller, relay module, power supply\n\u2022 Operation: Detects human presence within range \u2192 triggers motor to open door \u2192 auto-closes after configurable delay\n\u2022 Communication: Optional Wi-Fi integration for remote control via mobile app and access logging\n\u2022 Features: Adjustable sensitivity and delay time, manual override switch, entry/exit counter, energy-efficient standby mode\n\u2022 Use in Lab: Practical demonstration of sensor-actuator integration, motor control algorithms, and IoT-based access control \u2013 applicable to smart buildings, hospitals, and retail environments"
+				},
+				{
+					"title": "Auto Engine Control Unit (ECU)",
+					"description": "Auto Engine Control Unit (ECU)\n\u2022 Type: Automotive Electronic Control Unit \u2013 embedded system for engine management\n\u2022 Processor: Automotive-grade microcontroller (ARM Cortex-M / PowerPC based) with real-time processing capabilities\n\u2022 Sensors Interface: Crankshaft position, throttle position, mass air flow (MAF), oxygen sensor (lambda), coolant temperature, knock sensor inputs\n\u2022 Actuator Control: Fuel injectors, ignition coils, idle air control valve, EGR valve, variable valve timing\n\u2022 Communication: CAN bus (Controller Area Network), OBD-II diagnostic interface, LIN bus\n\u2022 Features: Real-time fuel injection timing, ignition advance mapping, emission control, fault code storage and diagnostic readout\n\u2022 Use in Lab: Demonstrates embedded systems in automotive IoT \u2013 students learn CAN bus communi"
+				}
+			],
+			"plus_code": "7JJM79R7+X8G",
+			"altitude_m": null,
+			"accuracy_m": 3.5
+		},
+		{
+			"id": "cvr_g_scene37",
+			"label": "L-106 IoT Lab (37)",
+			"building_id": "cvr",
+			"floor": 0,
+			"node_type": "corridor",
+			"lat": 22.292437,
+			"lon": 73.36333,
+			"category": "Academic",
+			"description": "CV Raman Ground \u2022 L-106 INTERNET OF THINGS INNOVATION LAB",
+			"is_destination": false,
+			"is_indoor": true,
+			"verified": true,
+			"indoor_xy": [
+				81.0,
+				16.48
+			],
+			"pano_file": "cvr_g/scene37.webp",
+			"pano_yaw_offset": 63.4,
+			"source_scene": "scene37",
+			"plus_code": "7JJM79R7+X8G",
+			"altitude_m": null,
+			"accuracy_m": 3.5
+		},
+		{
+			"id": "cvr_g_scene38",
+			"label": "L-108 Network Architecture Lab",
+			"building_id": "cvr",
+			"floor": 0,
+			"node_type": "room",
+			"lat": 22.292386,
+			"lon": 73.363222,
+			"category": "Academic",
+			"description": "Networking & Cisco lab",
+			"is_destination": true,
+			"is_indoor": true,
+			"verified": true,
+			"indoor_xy": [
+				68.0,
+				23.19
+			],
+			"pano_file": "cvr_g/scene38.webp",
+			"pano_yaw_offset": 41.3,
+			"source_scene": "scene38",
+			"info_notes": [
+				{
+					"title": "L-108 Network Architecture Lab",
+					"description": "Purpose\n\u2022 Hands-on learning in network design and configuration\n\u2022 Real-world network scenario simulation\n\u2022 Network planning, implementation, and optimization\nKey Equipment\n\u2022 Advanced routers and managed switches\n\u2022 Enterprise-grade servers\n\u2022 Network analysis and monitoring tools\n\u2022 Security testing platforms\nSkills Developed\n\u2022 Network topology design and implementation\n\u2022 Configuration and troubleshooting\n\u2022 Network security and analysis\n\u2022 IT infrastructure management"
+				},
+				{
+					"title": "Seminar Hall",
+					"description": "Purpose\n\u2022 Academic seminars and guest lectures\n\u2022 Technical presentations and workshops\n\u2022 Student project demonstrations\nInfrastructure\n\u2022 High-definition projector and display system\n\u2022 Professional sound and PA system\n\u2022 Seating capacity for large audiences\n\u2022 Air-conditioned environment\nActivities\n\u2022 Industry expert talks and panel discussions\n\u2022 Research paper presentations\n\u2022 Cultural and academic events\n\u2022 Online webinar hosting"
+				}
+			],
+			"plus_code": "7JJM79R7+X75",
+			"altitude_m": null,
+			"accuracy_m": 3.5
+		},
+		{
+			"id": "cvr_g_scene39",
+			"label": "L-108 Network Lab (39)",
+			"building_id": "cvr",
+			"floor": 0,
+			"node_type": "corridor",
+			"lat": 22.292414,
+			"lon": 73.363222,
+			"category": "Academic",
+			"description": "CV Raman Ground \u2022 L-108 Network Architecture Lab",
+			"is_destination": false,
+			"is_indoor": true,
+			"verified": true,
+			"indoor_xy": [
+				68.0,
+				19.53
+			],
+			"pano_file": "cvr_g/scene39.webp",
+			"pano_yaw_offset": -90.0,
+			"source_scene": "scene39",
+			"info_notes": [
+				{
+					"title": "Network Server Cabinet",
+					"description": "Network Server Cabinet\nA secure metal enclosure used to house, organize, and protect networking equipment.\n\u2022 Function: Provides a centralized location for switches, routers, patch panels, and servers.\n\u2022 Features: Includes a glass front door for easy monitoring, ventilation systems for heat dissipation, and standard 19-inch mounting rails.\n\u2022 Use in Lab: Teaches students how to physically structure a network, practice cable management, and understand enterprise-grade infrastructure deployment."
+				},
+				{
+					"title": "24-Port Managed Network Switch",
+					"description": "24-Port Managed Network Switch\nA core networking device that connects multiple computers and devices together on a Local Area Network (LAN).\n\u2022 Function: Uses packet switching to receive and forward data to the correct destination device.\n\u2022 Features: 24 Gigabit Ethernet ports, status LEDs, and managed capabilities for advanced configuration.\n\u2022 Use in Lab: Used for hands-on configuration of VLANs, spanning tree protocol (STP), port security, and understanding Layer 2 network topologies."
+				},
+				{
+					"title": "Network Router & Wireless Access Point",
+					"description": "Network Router & Wireless Access Point\nEssential hardware for routing network traffic and providing wireless connectivity.\n\u2022 Components: An enterprise-grade router (base unit) paired with a Wireless Access Point (white unit on top).\n\u2022 Function: The router directs data packets between different networks (e.g., LAN to WAN), while the access point allows wireless devices to connect to the wired network.\n\u2022 Use in Lab: Students use these to configure routing protocols (like OSPF or BGP), set up secure Wi-Fi networks, and manage network access control."
+				},
+				{
+					"title": "Fiber Optic Fusion Splicer Kit",
+					"description": "Fiber Optic Fusion Splicer Kit\nA highly precise instrument used to join two optical fibers end-to-end using an electric arc.\n\u2022 Contents: The rugged yellow case contains the main fusion splicer unit with a digital display, a precision fiber cleaver, stripping tools, and cleaning supplies.\n\u2022 Function: Melts and fuses optical fibers together to create a seamless, low-loss connection for high-speed data transmission.\n\u2022 Use in Lab: Provides practical experience in fiber optic cable preparation, splicing techniques, and testing, which are critical skills for modern high-bandwidth network installations."
+				},
+				{
+					"title": "PC INFORMATION",
+					"description": "PC INFORMATION\n\ud83d\udda5\ufe0f Device Details\u2022 Model: HP Pro Tower 280 G9 PCI Desktop PC\n\u2022 System Type: 64-bit (x64-based PC)\n\u2022 Manufacturer: HP\n\u2699\ufe0f Processor\u2022 Current CPU: Intel Core i7-12700 (12th Gen)\n\u2022 Cores/Threads: 12 Cores / 20 Threads\n\u2022 Base Speed: 2.10 GHz\n\ud83e\udde0 Memory (RAM)\u2022 Installed RAM: 16 GB\n\u2022 Usable RAM: 15.7 GB\n\ud83d\udcbe Storage\u2022 Primary Storage: SSD (Fast Performance) (Exact size depends on configuration)\n\ud83c\udfae Graphics\u2022 GPU: Intel UHD Graphics (Integrated)\n\ud83e\ude9f Operating System\u2022 OS: Windows 10 Pro\n\u2022 Version: 10.0.19045\n\ud83d\udd10 System Features\u2022 BIOS Mode: UEFI\n\u2022 Virtualization: Enabled\n\u2022 Secure Boot: Off"
+				}
+			],
+			"plus_code": "7JJM79R7+X79",
+			"altitude_m": null,
+			"accuracy_m": 3.5
+		},
+		{
+			"id": "cvr_g_scene40",
+			"label": "L-108 Network Lab (40)",
+			"building_id": "cvr",
+			"floor": 0,
+			"node_type": "corridor",
+			"lat": 22.292414,
+			"lon": 73.363231,
+			"category": "Academic",
+			"description": "CV Raman Ground \u2022 L-108 Network Architecture Lab",
+			"is_destination": false,
+			"is_indoor": true,
+			"verified": true,
+			"indoor_xy": [
+				69.0,
+				19.53
+			],
+			"pano_file": "cvr_g/scene40.webp",
+			"pano_yaw_offset": -90.0,
+			"source_scene": "scene40",
+			"plus_code": "7JJM79R7+X79",
+			"altitude_m": null,
+			"accuracy_m": 3.5
+		},
+		{
+			"id": "cvr_g_scene41",
+			"label": "L-108 Network Lab (41)",
+			"building_id": "cvr",
+			"floor": 0,
+			"node_type": "corridor",
+			"lat": 22.292418,
+			"lon": 73.363239,
+			"category": "Academic",
+			"description": "CV Raman Ground \u2022 L-108 Network Architecture Lab",
+			"is_destination": false,
+			"is_indoor": true,
+			"verified": true,
+			"indoor_xy": [
+				70.0,
+				18.92
+			],
+			"pano_file": "cvr_g/scene41.webp",
+			"pano_yaw_offset": -135.0,
+			"source_scene": "scene41",
+			"plus_code": "7JJM79R7+X79",
+			"altitude_m": null,
+			"accuracy_m": 3.5
+		},
+		{
+			"id": "cvr_g_scene42",
+			"label": "Seminar Hall (Ground)",
+			"building_id": "cvr",
+			"floor": 0,
+			"node_type": "room",
+			"lat": 22.292409,
+			"lon": 73.363189,
+			"category": "Academic",
+			"description": "CV Raman ground floor seminar hall",
+			"is_destination": true,
+			"is_indoor": true,
+			"verified": true,
+			"indoor_xy": [
+				64.0,
+				20.14
+			],
+			"pano_file": "cvr_g/scene42.webp",
+			"pano_yaw_offset": -90.0,
+			"source_scene": "scene42",
+			"plus_code": "7JJM79R7+X78",
+			"altitude_m": null,
+			"accuracy_m": 3.5
+		},
+		{
+			"id": "cvr_g_scene43",
+			"label": "Seminar Hall (43)",
+			"building_id": "cvr",
+			"floor": 0,
+			"node_type": "corridor",
+			"lat": 22.292409,
+			"lon": 73.363173,
+			"category": "Academic",
+			"description": "CV Raman Ground \u2022 Seminar Hall",
+			"is_destination": false,
+			"is_indoor": true,
+			"verified": true,
+			"indoor_xy": [
+				62.0,
+				20.14
+			],
+			"pano_file": "cvr_g/scene43.webp",
+			"pano_yaw_offset": 90.0,
+			"source_scene": "scene43",
+			"plus_code": "7JJM79R7+X77",
+			"altitude_m": null,
+			"accuracy_m": 3.5
+		},
+		{
+			"id": "cvr_g_scene44",
+			"label": "Fan Area",
+			"building_id": "cvr",
+			"floor": 0,
+			"node_type": "room",
+			"lat": 22.292386,
+			"lon": 73.363173,
+			"category": "Landmark",
+			"description": "Open central seating / fan area",
+			"is_destination": true,
+			"is_indoor": true,
+			"verified": true,
+			"indoor_xy": [
+				62.0,
+				23.19
+			],
+			"pano_file": "cvr_g/scene44.webp",
+			"pano_yaw_offset": -99.5,
+			"source_scene": "scene44",
+			"plus_code": "7JJM79R7+X73",
+			"altitude_m": null,
+			"accuracy_m": 3.5
+		},
+		{
+			"id": "cvr_g_scene45",
+			"label": "Lift Lobby (Ground)",
+			"building_id": "cvr",
+			"floor": 0,
+			"node_type": "elevator",
+			"lat": 22.292381,
+			"lon": 73.363123,
+			"category": "Academic",
+			"description": "Elevator access near central hall",
+			"is_destination": true,
+			"is_indoor": true,
+			"verified": true,
+			"indoor_xy": [
+				56.0,
+				23.8
+			],
+			"pano_file": "cvr_g/scene45.webp",
+			"pano_yaw_offset": -179.5,
+			"source_scene": "scene45",
+			"plus_code": "7JJM79R7+X65",
+			"altitude_m": null,
+			"accuracy_m": 3.5
+		},
+		{
+			"id": "cvr_g_scene46",
+			"label": "Way to First Floor (Stairs)",
+			"building_id": "cvr",
+			"floor": 0,
+			"node_type": "stair",
+			"lat": 22.292321,
+			"lon": 73.363098,
+			"category": "Academic",
+			"description": "Staircase route to 1F & 2F",
+			"is_destination": true,
+			"is_indoor": true,
+			"verified": true,
+			"indoor_xy": [
+				53.0,
+				31.74
+			],
+			"pano_file": "cvr_g/scene46.webp",
+			"pano_yaw_offset": -90.0,
+			"source_scene": "scene46",
+			"plus_code": "7JJM79R7+W6H",
+			"altitude_m": null,
+			"accuracy_m": 3.5
+		},
+		{
+			"id": "cvr_g_scene47",
+			"label": "Way to 1st Floor (47)",
+			"building_id": "cvr",
+			"floor": 0,
+			"node_type": "corridor",
+			"lat": 22.292321,
+			"lon": 73.363032,
+			"category": "Academic",
+			"description": "CV Raman Ground \u2022 Way to first floor",
+			"is_destination": false,
+			"is_indoor": true,
+			"verified": true,
+			"indoor_xy": [
+				45.0,
+				31.74
+			],
+			"pano_file": "cvr_g/scene47.webp",
+			"pano_yaw_offset": -90.0,
+			"source_scene": "scene47",
+			"plus_code": "7JJM79R7+W6F",
+			"altitude_m": null,
+			"accuracy_m": 3.5
+		},
+		{
+			"id": "cvr_g_scene48",
+			"label": "Way to 1st Floor (48)",
+			"building_id": "cvr",
+			"floor": 0,
+			"node_type": "corridor",
+			"lat": 22.292321,
+			"lon": 73.363016,
+			"category": "Academic",
+			"description": "CV Raman Ground \u2022 Way to first floor",
+			"is_destination": false,
+			"is_indoor": true,
+			"verified": true,
+			"indoor_xy": [
+				43.0,
+				31.74
+			],
+			"pano_file": "cvr_g/scene48.webp",
+			"pano_yaw_offset": 5.0,
+			"source_scene": "scene48",
+			"plus_code": "7JJM79R7+W6C",
+			"altitude_m": null,
+			"accuracy_m": 3.5
+		},
+		{
+			"id": "cvr_g_scene49",
+			"label": "Way to 1st Floor (49)",
+			"building_id": "cvr",
+			"floor": 0,
+			"node_type": "corridor",
+			"lat": 22.292321,
+			"lon": 73.362999,
+			"category": "Academic",
+			"description": "CV Raman Ground \u2022 Way to first floor",
+			"is_destination": false,
+			"is_indoor": true,
+			"verified": true,
+			"indoor_xy": [
+				41.0,
+				31.74
+			],
+			"pano_file": "cvr_g/scene49.webp",
+			"pano_yaw_offset": -90.0,
+			"source_scene": "scene49",
+			"plus_code": "7JJM79R7+W5H",
+			"altitude_m": null,
+			"accuracy_m": 3.5
+		},
+		{
+			"id": "cvr_g_scene50",
+			"label": "Way to 1st Floor (50)",
+			"building_id": "cvr",
+			"floor": 0,
+			"node_type": "corridor",
+			"lat": 22.292321,
+			"lon": 73.362983,
+			"category": "Academic",
+			"description": "CV Raman Ground \u2022 Way to first floor",
+			"is_destination": false,
+			"is_indoor": true,
+			"verified": true,
+			"indoor_xy": [
+				39.0,
+				31.74
+			],
+			"pano_file": "cvr_g/scene50.webp",
+			"pano_yaw_offset": -5.0,
+			"source_scene": "scene50",
+			"plus_code": "7JJM79R7+W5H",
+			"altitude_m": null,
+			"accuracy_m": 3.5
+		},
+		{
+			"id": "cvr_g_scene51",
+			"label": "Way to 1st Floor (51)",
+			"building_id": "cvr",
+			"floor": 0,
+			"node_type": "corridor",
+			"lat": 22.292339,
+			"lon": 73.363016,
+			"category": "Academic",
+			"description": "CV Raman Ground \u2022 Way to first floor",
+			"is_destination": false,
+			"is_indoor": true,
+			"verified": true,
+			"indoor_xy": [
+				43.0,
+				29.3
+			],
+			"pano_file": "cvr_g/scene51.webp",
+			"pano_yaw_offset": 0.0,
+			"source_scene": "scene51",
+			"plus_code": "7JJM79R7+W6J",
+			"altitude_m": null,
+			"accuracy_m": 3.5
+		},
+		{
+			"id": "cvr_g_scene52",
+			"label": "Way to 1st Floor (52)",
+			"building_id": "cvr",
+			"floor": 0,
+			"node_type": "corridor",
+			"lat": 22.292339,
+			"lon": 73.362999,
+			"category": "Academic",
+			"description": "CV Raman Ground \u2022 Way to first floor",
+			"is_destination": false,
+			"is_indoor": true,
+			"verified": true,
+			"indoor_xy": [
+				41.0,
+				29.3
+			],
+			"pano_file": "cvr_g/scene52.webp",
+			"pano_yaw_offset": -85.0,
+			"source_scene": "scene52",
+			"plus_code": "7JJM79R7+W5Q",
+			"altitude_m": null,
+			"accuracy_m": 3.5
+		},
+		{
+			"id": "cvr_g_scene53",
+			"label": "Way to 1st Floor (53)",
+			"building_id": "cvr",
+			"floor": 0,
+			"node_type": "corridor",
+			"lat": 22.292339,
+			"lon": 73.362983,
+			"category": "Academic",
+			"description": "CV Raman Ground \u2022 Way to first floor",
+			"is_destination": false,
+			"is_indoor": true,
+			"verified": true,
+			"indoor_xy": [
+				39.0,
+				29.3
+			],
+			"pano_file": "cvr_g/scene53.webp",
+			"pano_yaw_offset": -90.0,
+			"source_scene": "scene53",
+			"plus_code": "7JJM79R7+W5Q",
+			"altitude_m": null,
+			"accuracy_m": 3.5
+		},
+		{
+			"id": "cvr_g_scene54",
+			"label": "Way to 1st Floor (54)",
+			"building_id": "cvr",
+			"floor": 0,
+			"node_type": "corridor",
+			"lat": 22.292297,
+			"lon": 73.363123,
+			"category": "Academic",
+			"description": "CV Raman Ground \u2022 Way to first floor",
+			"is_destination": false,
+			"is_indoor": true,
+			"verified": true,
+			"indoor_xy": [
+				56.0,
+				34.79
+			],
+			"pano_file": "cvr_g/scene54.webp",
+			"pano_yaw_offset": -165.0,
+			"source_scene": "scene54",
+			"plus_code": "7JJM79R7+W69",
+			"altitude_m": null,
+			"accuracy_m": 3.5
+		},
+		{
+			"id": "cvr_g_scene55",
+			"label": "Apple Training Center (55)",
+			"building_id": "cvr",
+			"floor": 0,
+			"node_type": "corridor",
+			"lat": 22.292288,
+			"lon": 73.363247,
+			"category": "Academic",
+			"description": "CV Raman Ground \u2022 APPLE AUTHORIZED TRAINING CENTER",
+			"is_destination": false,
+			"is_indoor": true,
+			"verified": true,
+			"indoor_xy": [
+				71.0,
+				36.01
+			],
+			"pano_file": "cvr_g/scene55.webp",
+			"pano_yaw_offset": 121.7,
+			"source_scene": "scene55",
+			"plus_code": "7JJM79R7+W79",
+			"altitude_m": null,
+			"accuracy_m": 3.5
+		},
+		{
+			"id": "cvr_f1_stair",
+			"label": "CVR Stairs A (1F)",
+			"building_id": "cvr",
+			"floor": 1,
+			"node_type": "stair",
+			"lat": 22.292321,
+			"lon": 73.363098,
+			"category": "Academic",
+			"description": "1st floor staircase landing (sample)",
+			"is_destination": false,
+			"is_indoor": true,
+			"verified": false,
+			"indoor_xy": [
+				20.0,
+				7.0
+			],
+			"pano_file": "cvr/f1_hall.webp",
+			"pano_yaw_offset": 0.0,
+			"plus_code": "7JJM79R7+W6H",
+			"altitude_m": null,
+			"accuracy_m": null
+		},
+		{
+			"id": "cvr_f1_lift",
+			"label": "CVR Lift A (1F)",
+			"building_id": "cvr",
+			"floor": 1,
+			"node_type": "elevator",
+			"lat": 22.292381,
+			"lon": 73.363123,
+			"category": "Academic",
+			"description": "1st floor lift lobby (sample)",
+			"is_destination": false,
+			"is_indoor": true,
+			"verified": false,
+			"indoor_xy": [
+				32.0,
+				7.0
+			],
+			"pano_file": "cvr/f1_hall.webp",
+			"pano_yaw_offset": 0.0,
+			"plus_code": "7JJM79R7+X65",
+			"altitude_m": null,
+			"accuracy_m": null
+		},
+		{
+			"id": "cvr_f1_hall",
+			"label": "1F Main Corridor",
+			"building_id": "cvr",
+			"floor": 1,
+			"node_type": "corridor",
+			"lat": 22.29229,
+			"lon": 73.363148,
+			"category": "Academic",
+			"description": "Central 1st floor hallway (sample)",
+			"is_destination": false,
+			"is_indoor": true,
+			"verified": false,
+			"indoor_xy": [
+				20.0,
+				17.0
+			],
+			"pano_file": "cvr/f1_hall.webp",
+			"pano_yaw_offset": 0.0,
+			"plus_code": "7JJM79R7+W76",
+			"altitude_m": null,
+			"accuracy_m": null
+		},
+		{
+			"id": "cvr_f1_101",
+			"label": "Room 101 - Lecture Hall",
+			"building_id": "cvr",
+			"floor": 1,
+			"node_type": "room",
+			"lat": 22.29231,
+			"lon": 73.36304,
+			"category": "Academic",
+			"description": "1F West wing (same Plus Code as Room 204)",
+			"is_destination": true,
+			"is_indoor": true,
+			"verified": false,
+			"indoor_xy": [
+				7.0,
+				15.0
+			],
+			"pano_file": "cvr/f1_101.webp",
+			"pano_yaw_offset": 0.0,
+			"plus_code": "7JJM79R7+W6F",
+			"altitude_m": null,
+			"accuracy_m": null
+		},
+		{
+			"id": "cvr_f2_stair",
+			"label": "CVR Stairs A (2F)",
+			"building_id": "cvr",
+			"floor": 2,
+			"node_type": "stair",
+			"lat": 22.292321,
+			"lon": 73.363098,
+			"category": "Academic",
+			"description": "2nd floor staircase landing (sample)",
+			"is_destination": false,
+			"is_indoor": true,
+			"verified": false,
+			"indoor_xy": [
+				20.0,
+				7.0
+			],
+			"pano_file": "cvr/f2_hall.webp",
+			"pano_yaw_offset": 0.0,
+			"plus_code": "7JJM79R7+W6H",
+			"altitude_m": null,
+			"accuracy_m": null
+		},
+		{
+			"id": "cvr_f2_lift",
+			"label": "CVR Lift A (2F)",
+			"building_id": "cvr",
+			"floor": 2,
+			"node_type": "elevator",
+			"lat": 22.292381,
+			"lon": 73.363123,
+			"category": "Academic",
+			"description": "2nd floor lift lobby (sample)",
+			"is_destination": false,
+			"is_indoor": true,
+			"verified": false,
+			"indoor_xy": [
+				32.0,
+				7.0
+			],
+			"pano_file": "cvr/f2_hall.webp",
+			"pano_yaw_offset": 0.0,
+			"plus_code": "7JJM79R7+X65",
+			"altitude_m": null,
+			"accuracy_m": null
+		},
+		{
+			"id": "cvr_f2_hall",
+			"label": "2F Main Corridor",
+			"building_id": "cvr",
+			"floor": 2,
+			"node_type": "corridor",
+			"lat": 22.29229,
+			"lon": 73.363148,
+			"category": "Academic",
+			"description": "Central 2nd floor hallway (sample)",
+			"is_destination": false,
+			"is_indoor": true,
+			"verified": false,
+			"indoor_xy": [
+				20.0,
+				17.0
+			],
+			"pano_file": "cvr/f2_hall.webp",
+			"pano_yaw_offset": 0.0,
+			"plus_code": "7JJM79R7+W76",
+			"altitude_m": null,
+			"accuracy_m": null
+		},
+		{
+			"id": "cvr_f2_204",
+			"label": "Room 204 - AI & AR Lab",
+			"building_id": "cvr",
+			"floor": 2,
+			"node_type": "room",
+			"lat": 22.29231,
+			"lon": 73.36304,
+			"category": "Academic",
+			"description": "2F West wing (same Plus Code as Room 101)",
+			"is_destination": true,
+			"is_indoor": true,
+			"verified": false,
+			"indoor_xy": [
+				7.0,
+				15.0
+			],
+			"pano_file": "cvr/f2_204.webp",
+			"pano_yaw_offset": 0.0,
+			"plus_code": "7JJM79R7+W6F",
+			"altitude_m": null,
+			"accuracy_m": null
+		}
+	],
+	"edges": [
+		{
+			"from": "main_gate",
+			"to": "admin_ent",
+			"kind": "walk",
+			"accessible": true,
+			"bidirectional": true
+		},
+		{
+			"from": "admin_ent",
+			"to": "pu_circle",
+			"kind": "walk",
+			"accessible": true,
+			"bidirectional": true
+		},
+		{
+			"from": "pu_circle",
+			"to": "library_ent",
+			"kind": "walk",
+			"accessible": true,
+			"bidirectional": true
+		},
+		{
+			"from": "pu_circle",
+			"to": "tea_post",
+			"kind": "walk",
+			"accessible": true,
+			"bidirectional": true
+		},
+		{
+			"from": "tea_post",
+			"to": "supermarket",
+			"kind": "walk",
+			"accessible": true,
+			"bidirectional": true
+		},
+		{
+			"from": "supermarket",
+			"to": "temple_junc",
+			"kind": "walk",
+			"accessible": true,
+			"bidirectional": true
+		},
+		{
+			"from": "temple_junc",
+			"to": "tagore_a",
+			"kind": "walk",
+			"accessible": true,
+			"bidirectional": true
+		},
+		{
+			"from": "tagore_a",
+			"to": "kathi_junc",
+			"kind": "walk",
+			"accessible": true,
+			"bidirectional": true
+		},
+		{
+			"from": "temple_junc",
+			"to": "cv_circle",
+			"kind": "walk",
+			"accessible": true,
+			"bidirectional": true
+		},
+		{
+			"from": "kathi_junc",
+			"to": "cv_circle",
+			"kind": "walk",
+			"accessible": true,
+			"bidirectional": true
+		},
+		{
+			"from": "cv_circle",
+			"to": "cvr_g_scene1",
+			"kind": "walk",
+			"accessible": true,
+			"bidirectional": true
+		},
+		{
+			"from": "cvr_g_scene1",
+			"to": "cvr_g_scene2",
+			"kind": "indoor_walk",
+			"weight_m": 2.1,
+			"accessible": true,
+			"bidirectional": false,
+			"yaw_deg": 0.0,
+			"pitch_deg": -15.0,
+			"target_yaw_deg": 0.0
+		},
+		{
+			"from": "cvr_g_scene2",
+			"to": "cvr_g_scene3",
+			"kind": "indoor_walk",
+			"weight_m": 2.0,
+			"accessible": true,
+			"bidirectional": false,
+			"yaw_deg": 0.0,
+			"pitch_deg": -15.0,
+			"target_yaw_deg": 0.0
+		},
+		{
+			"from": "cvr_g_scene2",
+			"to": "cvr_g_scene1",
+			"kind": "indoor_walk",
+			"weight_m": 2.1,
+			"accessible": true,
+			"bidirectional": false,
+			"yaw_deg": 180.0,
+			"pitch_deg": -15.0,
+			"target_yaw_deg": 180.0
+		},
+		{
+			"from": "cvr_g_scene3",
+			"to": "cvr_g_scene54",
+			"kind": "indoor_walk",
+			"weight_m": 4.0,
+			"accessible": true,
+			"bidirectional": false,
+			"yaw_deg": -25.0,
+			"pitch_deg": -15.0,
+			"target_yaw_deg": 120.0
+		},
+		{
+			"from": "cvr_g_scene3",
+			"to": "cvr_g_scene6",
+			"kind": "indoor_walk",
+			"weight_m": 4.2,
+			"accessible": true,
+			"bidirectional": false,
+			"yaw_deg": 30.0,
+			"pitch_deg": -15.0,
+			"target_yaw_deg": 5.0
+		},
+		{
+			"from": "cvr_g_scene3",
+			"to": "cvr_g_scene2",
+			"kind": "indoor_walk",
+			"weight_m": 2.0,
+			"accessible": true,
+			"bidirectional": false,
+			"yaw_deg": -180.0,
+			"pitch_deg": -10.0,
+			"target_yaw_deg": 180.0
+		},
+		{
+			"from": "cvr_g_scene4",
+			"to": "cvr_g_scene5",
+			"kind": "indoor_walk",
+			"weight_m": 4.9,
+			"accessible": true,
+			"bidirectional": false,
+			"yaw_deg": 0.0,
+			"pitch_deg": -15.0,
+			"target_yaw_deg": 100.0
+		},
+		{
+			"from": "cvr_g_scene4",
+			"to": "cvr_g_scene54",
+			"kind": "indoor_walk",
+			"weight_m": 10.7,
+			"accessible": true,
+			"bidirectional": false,
+			"yaw_deg": 190.0,
+			"pitch_deg": -15.0,
+			"target_yaw_deg": -60.0
+		},
+		{
+			"from": "cvr_g_scene4",
+			"to": "cvr_g_scene45",
+			"kind": "indoor_walk",
+			"weight_m": 11.9,
+			"accessible": true,
+			"bidirectional": false,
+			"yaw_deg": 160.0,
+			"pitch_deg": -15.0,
+			"target_yaw_deg": -95.0
+		},
+		{
+			"from": "cvr_g_scene5",
+			"to": "cvr_g_scene4",
+			"kind": "indoor_walk",
+			"weight_m": 4.9,
+			"accessible": true,
+			"bidirectional": false,
+			"yaw_deg": -80.0,
+			"pitch_deg": -15.0,
+			"target_yaw_deg": 180.0
+		},
+		{
+			"from": "cvr_g_scene6",
+			"to": "cvr_g_scene10",
+			"kind": "indoor_walk",
+			"weight_m": 2.0,
+			"accessible": true,
+			"bidirectional": false,
+			"yaw_deg": 90.0,
+			"pitch_deg": -15.0,
+			"target_yaw_deg": 100.0
+		},
+		{
+			"from": "cvr_g_scene6",
+			"to": "cvr_g_scene55",
+			"kind": "indoor_walk",
+			"weight_m": 5.2,
+			"accessible": true,
+			"bidirectional": false,
+			"yaw_deg": 5.0,
+			"pitch_deg": -15.0,
+			"target_yaw_deg": 0.0
+		},
+		{
+			"from": "cvr_g_scene6",
+			"to": "cvr_g_scene3",
+			"kind": "indoor_walk",
+			"weight_m": 4.2,
+			"accessible": true,
+			"bidirectional": false,
+			"yaw_deg": -175.0,
+			"pitch_deg": -15.0,
+			"target_yaw_deg": -88.0
+		},
+		{
+			"from": "cvr_g_scene7",
+			"to": "cvr_g_scene8",
+			"kind": "indoor_walk",
+			"weight_m": 2.6,
+			"accessible": true,
+			"bidirectional": false,
+			"yaw_deg": 0.0,
+			"pitch_deg": -15.0,
+			"target_yaw_deg": 180.0
+		},
+		{
+			"from": "cvr_g_scene7",
+			"to": "cvr_g_scene55",
+			"kind": "indoor_walk",
+			"weight_m": 3.6,
+			"accessible": true,
+			"bidirectional": false,
+			"yaw_deg": -90.0,
+			"pitch_deg": -15.0,
+			"target_yaw_deg": 80.0
+		},
+		{
+			"from": "cvr_g_scene7",
+			"to": "cvr_g_scene29",
+			"kind": "indoor_walk",
+			"weight_m": 7.8,
+			"accessible": true,
+			"bidirectional": false,
+			"yaw_deg": 90.0,
+			"pitch_deg": -15.0,
+			"target_yaw_deg": -85.0
+		},
+		{
+			"from": "cvr_g_scene8",
+			"to": "cvr_g_scene7",
+			"kind": "indoor_walk",
+			"weight_m": 2.6,
+			"accessible": true,
+			"bidirectional": false,
+			"yaw_deg": 0.0,
+			"pitch_deg": -15.0,
+			"target_yaw_deg": 180.0
+		},
+		{
+			"from": "cvr_g_scene8",
+			"to": "cvr_g_scene26",
+			"kind": "indoor_walk",
+			"weight_m": 2.1,
+			"accessible": true,
+			"bidirectional": false,
+			"yaw_deg": -90.0,
+			"pitch_deg": -15.0,
+			"target_yaw_deg": 90.0
+		},
+		{
+			"from": "cvr_g_scene9",
+			"to": "cvr_g_scene19",
+			"kind": "indoor_walk",
+			"weight_m": 3.4,
+			"accessible": true,
+			"bidirectional": false,
+			"yaw_deg": 0.0,
+			"pitch_deg": -15.0,
+			"target_yaw_deg": -90.0
+		},
+		{
+			"from": "cvr_g_scene9",
+			"to": "cvr_g_scene13",
+			"kind": "indoor_walk",
+			"weight_m": 2.6,
+			"accessible": true,
+			"bidirectional": false,
+			"yaw_deg": -90.0,
+			"pitch_deg": -15.0,
+			"target_yaw_deg": 0.0
+		},
+		{
+			"from": "cvr_g_scene9",
+			"to": "cvr_g_scene55",
+			"kind": "indoor_walk",
+			"weight_m": 2.8,
+			"accessible": true,
+			"bidirectional": false,
+			"yaw_deg": -180.0,
+			"pitch_deg": -15.0,
+			"target_yaw_deg": -178.0
+		},
+		{
+			"from": "cvr_g_scene10",
+			"to": "cvr_g_scene11",
+			"kind": "indoor_walk",
+			"weight_m": 2.0,
+			"accessible": true,
+			"bidirectional": false,
+			"yaw_deg": 15.0,
+			"pitch_deg": -15.0,
+			"target_yaw_deg": 0.0
+		},
+		{
+			"from": "cvr_g_scene10",
+			"to": "cvr_g_scene6",
+			"kind": "indoor_walk",
+			"weight_m": 2.0,
+			"accessible": true,
+			"bidirectional": false,
+			"yaw_deg": -80.0,
+			"pitch_deg": -15.0,
+			"target_yaw_deg": -90.0
+		},
+		{
+			"from": "cvr_g_scene11",
+			"to": "cvr_g_scene12",
+			"kind": "indoor_walk",
+			"weight_m": 2.0,
+			"accessible": true,
+			"bidirectional": false,
+			"yaw_deg": 0.0,
+			"pitch_deg": -15.0,
+			"target_yaw_deg": -30.0
+		},
+		{
+			"from": "cvr_g_scene11",
+			"to": "cvr_g_scene10",
+			"kind": "indoor_walk",
+			"weight_m": 2.0,
+			"accessible": true,
+			"bidirectional": false,
+			"yaw_deg": 180.0,
+			"pitch_deg": -15.0,
+			"target_yaw_deg": -165.0
+		},
+		{
+			"from": "cvr_g_scene12",
+			"to": "cvr_g_scene11",
+			"kind": "indoor_walk",
+			"weight_m": 2.0,
+			"accessible": true,
+			"bidirectional": false,
+			"yaw_deg": 150.0,
+			"pitch_deg": -15.0,
+			"target_yaw_deg": 180.0
+		},
+		{
+			"from": "cvr_g_scene13",
+			"to": "cvr_g_scene14",
+			"kind": "indoor_walk",
+			"weight_m": 3.1,
+			"accessible": true,
+			"bidirectional": false,
+			"yaw_deg": 0.0,
+			"pitch_deg": -15.0,
+			"target_yaw_deg": 90.0
+		},
+		{
+			"from": "cvr_g_scene13",
+			"to": "cvr_g_scene19",
+			"kind": "indoor_walk",
+			"weight_m": 4.3,
+			"accessible": true,
+			"bidirectional": false,
+			"yaw_deg": 190.0,
+			"pitch_deg": -15.0,
+			"target_yaw_deg": 0.0
+		},
+		{
+			"from": "cvr_g_scene14",
+			"to": "cvr_g_scene15",
+			"kind": "indoor_walk",
+			"weight_m": 2.0,
+			"accessible": true,
+			"bidirectional": false,
+			"yaw_deg": 0.0,
+			"pitch_deg": -15.0,
+			"target_yaw_deg": 0.0
+		},
+		{
+			"from": "cvr_g_scene14",
+			"to": "cvr_g_scene13",
+			"kind": "indoor_walk",
+			"weight_m": 3.1,
+			"accessible": true,
+			"bidirectional": false,
+			"yaw_deg": -90.0,
+			"pitch_deg": -15.0,
+			"target_yaw_deg": 180.0
+		},
+		{
+			"from": "cvr_g_scene15",
+			"to": "cvr_g_scene16",
+			"kind": "indoor_walk",
+			"weight_m": 2.0,
+			"accessible": true,
+			"bidirectional": false,
+			"yaw_deg": 80.0,
+			"pitch_deg": -15.0,
+			"target_yaw_deg": 90.0
+		},
+		{
+			"from": "cvr_g_scene16",
+			"to": "cvr_g_scene17",
+			"kind": "indoor_walk",
+			"weight_m": 2.0,
+			"accessible": true,
+			"bidirectional": false,
+			"yaw_deg": 90.0,
+			"pitch_deg": -15.0,
+			"target_yaw_deg": 90.0
+		},
+		{
+			"from": "cvr_g_scene16",
+			"to": "cvr_g_scene15",
+			"kind": "indoor_walk",
+			"weight_m": 2.0,
+			"accessible": true,
+			"bidirectional": false,
+			"yaw_deg": -90.0,
+			"pitch_deg": -15.0,
+			"target_yaw_deg": -100.0
+		},
+		{
+			"from": "cvr_g_scene17",
+			"to": "cvr_g_scene18",
+			"kind": "indoor_walk",
+			"weight_m": 2.0,
+			"accessible": true,
+			"bidirectional": false,
+			"yaw_deg": 90.0,
+			"pitch_deg": -15.0,
+			"target_yaw_deg": 90.0
+		},
+		{
+			"from": "cvr_g_scene17",
+			"to": "cvr_g_scene16",
+			"kind": "indoor_walk",
+			"weight_m": 2.0,
+			"accessible": true,
+			"bidirectional": false,
+			"yaw_deg": -90.0,
+			"pitch_deg": -15.0,
+			"target_yaw_deg": -90.0
+		},
+		{
+			"from": "cvr_g_scene18",
+			"to": "cvr_g_scene14",
+			"kind": "indoor_walk",
+			"weight_m": 6.0,
+			"accessible": true,
+			"bidirectional": false,
+			"yaw_deg": 90.0,
+			"pitch_deg": -15.0,
+			"target_yaw_deg": -90.0
+		},
+		{
+			"from": "cvr_g_scene18",
+			"to": "cvr_g_scene17",
+			"kind": "indoor_walk",
+			"weight_m": 2.0,
+			"accessible": true,
+			"bidirectional": false,
+			"yaw_deg": -90.0,
+			"pitch_deg": -15.0,
+			"target_yaw_deg": -90.0
+		},
+		{
+			"from": "cvr_g_scene19",
+			"to": "cvr_g_scene20",
+			"kind": "indoor_walk",
+			"weight_m": 2.2,
+			"accessible": true,
+			"bidirectional": false,
+			"yaw_deg": 0.0,
+			"pitch_deg": -15.0,
+			"target_yaw_deg": -80.0
+		},
+		{
+			"from": "cvr_g_scene19",
+			"to": "cvr_g_scene23",
+			"kind": "indoor_walk",
+			"weight_m": 2.2,
+			"accessible": true,
+			"bidirectional": false,
+			"yaw_deg": -45.0,
+			"pitch_deg": -15.0,
+			"target_yaw_deg": 90.0
+		},
+		{
+			"from": "cvr_g_scene19",
+			"to": "cvr_g_scene9",
+			"kind": "indoor_walk",
+			"weight_m": 3.4,
+			"accessible": true,
+			"bidirectional": false,
+			"yaw_deg": 90.0,
+			"pitch_deg": -15.0,
+			"target_yaw_deg": 180.0
+		},
+		{
+			"from": "cvr_g_scene20",
+			"to": "cvr_g_scene21",
+			"kind": "indoor_walk",
+			"weight_m": 2.0,
+			"accessible": true,
+			"bidirectional": false,
+			"yaw_deg": 0.0,
+			"pitch_deg": -15.0,
+			"target_yaw_deg": 0.0
+		},
+		{
+			"from": "cvr_g_scene20",
+			"to": "cvr_g_scene19",
+			"kind": "indoor_walk",
+			"weight_m": 2.2,
+			"accessible": true,
+			"bidirectional": false,
+			"yaw_deg": 100.0,
+			"pitch_deg": -15.0,
+			"target_yaw_deg": 180.0
+		},
+		{
+			"from": "cvr_g_scene21",
+			"to": "cvr_g_scene22",
+			"kind": "indoor_walk",
+			"weight_m": 2.0,
+			"accessible": true,
+			"bidirectional": false,
+			"yaw_deg": 0.0,
+			"pitch_deg": -15.0,
+			"target_yaw_deg": 0.0
+		},
+		{
+			"from": "cvr_g_scene21",
+			"to": "cvr_g_scene20",
+			"kind": "indoor_walk",
+			"weight_m": 2.0,
+			"accessible": true,
+			"bidirectional": false,
+			"yaw_deg": 180.0,
+			"pitch_deg": -15.0,
+			"target_yaw_deg": 180.0
+		},
+		{
+			"from": "cvr_g_scene22",
+			"to": "cvr_g_scene21",
+			"kind": "indoor_walk",
+			"weight_m": 2.0,
+			"accessible": true,
+			"bidirectional": false,
+			"yaw_deg": 180.0,
+			"pitch_deg": -15.0,
+			"target_yaw_deg": 180.0
+		},
+		{
+			"from": "cvr_g_scene23",
+			"to": "cvr_g_scene24",
+			"kind": "indoor_walk",
+			"weight_m": 2.0,
+			"accessible": true,
+			"bidirectional": false,
+			"yaw_deg": 0.0,
+			"pitch_deg": -15.0,
+			"target_yaw_deg": 0.0
+		},
+		{
+			"from": "cvr_g_scene23",
+			"to": "cvr_g_scene19",
+			"kind": "indoor_walk",
+			"weight_m": 2.2,
+			"accessible": true,
+			"bidirectional": false,
+			"yaw_deg": -90.0,
+			"pitch_deg": -15.0,
+			"target_yaw_deg": 135.0
+		},
+		{
+			"from": "cvr_g_scene24",
+			"to": "cvr_g_scene25",
+			"kind": "indoor_walk",
+			"weight_m": 2.0,
+			"accessible": true,
+			"bidirectional": false,
+			"yaw_deg": 0.0,
+			"pitch_deg": -15.0,
+			"target_yaw_deg": 0.0
+		},
+		{
+			"from": "cvr_g_scene24",
+			"to": "cvr_g_scene23",
+			"kind": "indoor_walk",
+			"weight_m": 2.0,
+			"accessible": true,
+			"bidirectional": false,
+			"yaw_deg": 180.0,
+			"pitch_deg": -15.0,
+			"target_yaw_deg": 180.0
+		},
+		{
+			"from": "cvr_g_scene25",
+			"to": "cvr_g_scene24",
+			"kind": "indoor_walk",
+			"weight_m": 2.0,
+			"accessible": true,
+			"bidirectional": false,
+			"yaw_deg": 180.0,
+			"pitch_deg": -15.0,
+			"target_yaw_deg": 180.0
+		},
+		{
+			"from": "cvr_g_scene26",
+			"to": "cvr_g_scene27",
+			"kind": "indoor_walk",
+			"weight_m": 2.1,
+			"accessible": true,
+			"bidirectional": false,
+			"yaw_deg": 90.0,
+			"pitch_deg": -15.0,
+			"target_yaw_deg": 170.0
+		},
+		{
+			"from": "cvr_g_scene26",
+			"to": "cvr_g_scene8",
+			"kind": "indoor_walk",
+			"weight_m": 2.1,
+			"accessible": true,
+			"bidirectional": false,
+			"yaw_deg": -90.0,
+			"pitch_deg": -15.0,
+			"target_yaw_deg": 90.0
+		},
+		{
+			"from": "cvr_g_scene27",
+			"to": "cvr_g_scene26",
+			"kind": "indoor_walk",
+			"weight_m": 2.1,
+			"accessible": true,
+			"bidirectional": false,
+			"yaw_deg": -10.0,
+			"pitch_deg": -15.0,
+			"target_yaw_deg": -90.0
+		},
+		{
+			"from": "cvr_g_scene27",
+			"to": "cvr_g_scene28",
+			"kind": "indoor_walk",
+			"weight_m": 21.0,
+			"accessible": true,
+			"bidirectional": false,
+			"yaw_deg": 90.0,
+			"pitch_deg": -15.0,
+			"target_yaw_deg": 0.0
+		},
+		{
+			"from": "cvr_g_scene28",
+			"to": "cvr_g_scene26",
+			"kind": "indoor_walk",
+			"weight_m": 22.4,
+			"accessible": true,
+			"bidirectional": false,
+			"yaw_deg": -10.0,
+			"pitch_deg": -15.0,
+			"target_yaw_deg": -90.0
+		},
+		{
+			"from": "cvr_g_scene29",
+			"to": "cvr_g_scene30",
+			"kind": "indoor_walk",
+			"weight_m": 3.4,
+			"accessible": true,
+			"bidirectional": false,
+			"yaw_deg": 0.0,
+			"pitch_deg": -15.0,
+			"target_yaw_deg": 0.0
+		},
+		{
+			"from": "cvr_g_scene29",
+			"to": "cvr_g_scene38",
+			"kind": "indoor_walk",
+			"weight_m": 2.6,
+			"accessible": true,
+			"bidirectional": false,
+			"yaw_deg": 180.0,
+			"pitch_deg": -15.0,
+			"target_yaw_deg": -92.0
+		},
+		{
+			"from": "cvr_g_scene29",
+			"to": "cvr_g_scene7",
+			"kind": "indoor_walk",
+			"weight_m": 7.8,
+			"accessible": true,
+			"bidirectional": false,
+			"yaw_deg": 95.0,
+			"pitch_deg": -15.0,
+			"target_yaw_deg": -90.0
+		},
+		{
+			"from": "cvr_g_scene30",
+			"to": "cvr_g_scene31",
+			"kind": "indoor_walk",
+			"weight_m": 2.0,
+			"accessible": true,
+			"bidirectional": false,
+			"yaw_deg": 0.0,
+			"pitch_deg": -15.0,
+			"target_yaw_deg": 85.0
+		},
+		{
+			"from": "cvr_g_scene30",
+			"to": "cvr_g_scene29",
+			"kind": "indoor_walk",
+			"weight_m": 3.4,
+			"accessible": true,
+			"bidirectional": false,
+			"yaw_deg": 180.0,
+			"pitch_deg": -15.0,
+			"target_yaw_deg": 180.0
+		},
+		{
+			"from": "cvr_g_scene31",
+			"to": "cvr_g_scene30",
+			"kind": "indoor_walk",
+			"weight_m": 2.0,
+			"accessible": true,
+			"bidirectional": false,
+			"yaw_deg": -95.0,
+			"pitch_deg": -15.0,
+			"target_yaw_deg": 180.0
+		},
+		{
+			"from": "cvr_g_scene31",
+			"to": "cvr_g_scene32",
+			"kind": "indoor_walk",
+			"weight_m": 3.1,
+			"accessible": true,
+			"bidirectional": false,
+			"yaw_deg": -25.0,
+			"pitch_deg": -15.0,
+			"target_yaw_deg": 90.0
+		},
+		{
+			"from": "cvr_g_scene31",
+			"to": "cvr_g_scene35",
+			"kind": "indoor_walk",
+			"weight_m": 3.1,
+			"accessible": true,
+			"bidirectional": false,
+			"yaw_deg": 15.0,
+			"pitch_deg": -15.0,
+			"target_yaw_deg": -90.0
+		},
+		{
+			"from": "cvr_g_scene32",
+			"to": "cvr_g_scene31",
+			"kind": "indoor_walk",
+			"weight_m": 3.1,
+			"accessible": true,
+			"bidirectional": false,
+			"yaw_deg": -90.0,
+			"pitch_deg": -15.0,
+			"target_yaw_deg": 155.0
+		},
+		{
+			"from": "cvr_g_scene32",
+			"to": "cvr_g_scene33",
+			"kind": "indoor_walk",
+			"weight_m": 2.0,
+			"accessible": true,
+			"bidirectional": false,
+			"yaw_deg": 0.0,
+			"pitch_deg": -15.0,
+			"target_yaw_deg": 0.0
+		},
+		{
+			"from": "cvr_g_scene33",
+			"to": "cvr_g_scene34",
+			"kind": "indoor_walk",
+			"weight_m": 2.0,
+			"accessible": true,
+			"bidirectional": false,
+			"yaw_deg": 0.0,
+			"pitch_deg": -15.0,
+			"target_yaw_deg": -178.0
+		},
+		{
+			"from": "cvr_g_scene33",
+			"to": "cvr_g_scene32",
+			"kind": "indoor_walk",
+			"weight_m": 2.0,
+			"accessible": true,
+			"bidirectional": false,
+			"yaw_deg": 180.0,
+			"pitch_deg": -15.0,
+			"target_yaw_deg": 180.0
+		},
+		{
+			"from": "cvr_g_scene34",
+			"to": "cvr_g_scene33",
+			"kind": "indoor_walk",
+			"weight_m": 2.0,
+			"accessible": true,
+			"bidirectional": false,
+			"yaw_deg": 2.0,
+			"pitch_deg": -10.0,
+			"target_yaw_deg": 180.0
+		},
+		{
+			"from": "cvr_g_scene35",
+			"to": "cvr_g_scene36",
+			"kind": "indoor_walk",
+			"weight_m": 2.0,
+			"accessible": true,
+			"bidirectional": false,
+			"yaw_deg": 2.0,
+			"pitch_deg": -10.0,
+			"target_yaw_deg": 0.0
+		},
+		{
+			"from": "cvr_g_scene35",
+			"to": "cvr_g_scene31",
+			"kind": "indoor_walk",
+			"weight_m": 3.1,
+			"accessible": true,
+			"bidirectional": false,
+			"yaw_deg": 90.0,
+			"pitch_deg": -15.0,
+			"target_yaw_deg": -165.0
+		},
+		{
+			"from": "cvr_g_scene36",
+			"to": "cvr_g_scene37",
+			"kind": "indoor_walk",
+			"weight_m": 2.0,
+			"accessible": true,
+			"bidirectional": false,
+			"yaw_deg": 2.0,
+			"pitch_deg": -15.0,
+			"target_yaw_deg": 0.0
+		},
+		{
+			"from": "cvr_g_scene36",
+			"to": "cvr_g_scene35",
+			"kind": "indoor_walk",
+			"weight_m": 2.0,
+			"accessible": true,
+			"bidirectional": false,
+			"yaw_deg": 180.0,
+			"pitch_deg": -15.0,
+			"target_yaw_deg": -178.0
+		},
+		{
+			"from": "cvr_g_scene37",
+			"to": "cvr_g_scene36",
+			"kind": "indoor_walk",
+			"weight_m": 2.0,
+			"accessible": true,
+			"bidirectional": false,
+			"yaw_deg": 180.0,
+			"pitch_deg": -10.0,
+			"target_yaw_deg": -178.0
+		},
+		{
+			"from": "cvr_g_scene38",
+			"to": "cvr_g_scene42",
+			"kind": "indoor_walk",
+			"weight_m": 4.3,
+			"accessible": true,
+			"bidirectional": false,
+			"yaw_deg": -80.0,
+			"pitch_deg": -10.0,
+			"target_yaw_deg": 0.0
+		},
+		{
+			"from": "cvr_g_scene38",
+			"to": "cvr_g_scene44",
+			"kind": "indoor_walk",
+			"weight_m": 5.1,
+			"accessible": true,
+			"bidirectional": false,
+			"yaw_deg": -95.0,
+			"pitch_deg": -10.0,
+			"target_yaw_deg": 2.0
+		},
+		{
+			"from": "cvr_g_scene38",
+			"to": "cvr_g_scene39",
+			"kind": "indoor_walk",
+			"weight_m": 3.1,
+			"accessible": true,
+			"bidirectional": false,
+			"yaw_deg": 2.0,
+			"pitch_deg": -10.0,
+			"target_yaw_deg": 90.0
+		},
+		{
+			"from": "cvr_g_scene38",
+			"to": "cvr_g_scene29",
+			"kind": "indoor_walk",
+			"weight_m": 2.6,
+			"accessible": true,
+			"bidirectional": false,
+			"yaw_deg": 88.0,
+			"pitch_deg": -15.0,
+			"target_yaw_deg": 0.0
+		},
+		{
+			"from": "cvr_g_scene39",
+			"to": "cvr_g_scene38",
+			"kind": "indoor_walk",
+			"weight_m": 3.1,
+			"accessible": true,
+			"bidirectional": false,
+			"yaw_deg": -90.0,
+			"pitch_deg": -10.0,
+			"target_yaw_deg": -178.0
+		},
+		{
+			"from": "cvr_g_scene39",
+			"to": "cvr_g_scene40",
+			"kind": "indoor_walk",
+			"weight_m": 2.0,
+			"accessible": true,
+			"bidirectional": false,
+			"yaw_deg": 180.0,
+			"pitch_deg": -10.0,
+			"target_yaw_deg": 180.0
+		},
+		{
+			"from": "cvr_g_scene40",
+			"to": "cvr_g_scene39",
+			"kind": "indoor_walk",
+			"weight_m": 2.0,
+			"accessible": true,
+			"bidirectional": false,
+			"yaw_deg": 0.0,
+			"pitch_deg": -15.0,
+			"target_yaw_deg": 0.0
+		},
+		{
+			"from": "cvr_g_scene40",
+			"to": "cvr_g_scene41",
+			"kind": "indoor_walk",
+			"weight_m": 2.0,
+			"accessible": true,
+			"bidirectional": false,
+			"yaw_deg": 180.0,
+			"pitch_deg": -10.0,
+			"target_yaw_deg": 180.0
+		},
+		{
+			"from": "cvr_g_scene41",
+			"to": "cvr_g_scene40",
+			"kind": "indoor_walk",
+			"weight_m": 2.0,
+			"accessible": true,
+			"bidirectional": false,
+			"yaw_deg": 0.0,
+			"pitch_deg": -10.0,
+			"target_yaw_deg": 0.0
+		},
+		{
+			"from": "cvr_g_scene42",
+			"to": "cvr_g_scene43",
+			"kind": "indoor_walk",
+			"weight_m": 2.0,
+			"accessible": true,
+			"bidirectional": false,
+			"yaw_deg": 0.0,
+			"pitch_deg": -10.0,
+			"target_yaw_deg": 180.0
+		},
+		{
+			"from": "cvr_g_scene42",
+			"to": "cvr_g_scene44",
+			"kind": "indoor_walk",
+			"weight_m": 3.1,
+			"accessible": true,
+			"bidirectional": false,
+			"yaw_deg": -90.0,
+			"pitch_deg": -15.0,
+			"target_yaw_deg": 0.0
+		},
+		{
+			"from": "cvr_g_scene43",
+			"to": "cvr_g_scene42",
+			"kind": "indoor_walk",
+			"weight_m": 2.0,
+			"accessible": true,
+			"bidirectional": false,
+			"yaw_deg": 0.0,
+			"pitch_deg": -10.0,
+			"target_yaw_deg": 180.0
+		},
+		{
+			"from": "cvr_g_scene44",
+			"to": "cvr_g_scene45",
+			"kind": "indoor_walk",
+			"weight_m": 5.1,
+			"accessible": true,
+			"bidirectional": false,
+			"yaw_deg": 0.0,
+			"pitch_deg": -10.0,
+			"target_yaw_deg": 80.0
+		},
+		{
+			"from": "cvr_g_scene44",
+			"to": "cvr_g_scene38",
+			"kind": "indoor_walk",
+			"weight_m": 5.1,
+			"accessible": true,
+			"bidirectional": false,
+			"yaw_deg": 182.0,
+			"pitch_deg": -10.0,
+			"target_yaw_deg": 85.0
+		},
+		{
+			"from": "cvr_g_scene45",
+			"to": "cvr_g_scene44",
+			"kind": "indoor_walk",
+			"weight_m": 5.1,
+			"accessible": true,
+			"bidirectional": false,
+			"yaw_deg": -100.0,
+			"pitch_deg": -15.0,
+			"target_yaw_deg": 180.0
+		},
+		{
+			"from": "cvr_g_scene45",
+			"to": "cvr_g_scene4",
+			"kind": "indoor_walk",
+			"weight_m": 11.9,
+			"accessible": true,
+			"bidirectional": false,
+			"yaw_deg": 85.0,
+			"pitch_deg": -15.0,
+			"target_yaw_deg": -20.0
+		},
+		{
+			"from": "cvr_g_scene45",
+			"to": "cvr_g_scene54",
+			"kind": "indoor_walk",
+			"weight_m": 9.3,
+			"accessible": true,
+			"bidirectional": false,
+			"yaw_deg": 0.0,
+			"pitch_deg": -15.0,
+			"target_yaw_deg": 20.0
+		},
+		{
+			"from": "cvr_g_scene46",
+			"to": "cvr_g_scene47",
+			"kind": "indoor_walk",
+			"weight_m": 6.8,
+			"accessible": true,
+			"bidirectional": false,
+			"yaw_deg": 0.0,
+			"pitch_deg": -10.0,
+			"target_yaw_deg": -85.0
+		},
+		{
+			"from": "cvr_g_scene46",
+			"to": "cvr_g_scene54",
+			"kind": "indoor_walk",
+			"weight_m": 3.6,
+			"accessible": true,
+			"bidirectional": false,
+			"yaw_deg": 95.0,
+			"pitch_deg": -25.0,
+			"target_yaw_deg": -10.0
+		},
+		{
+			"from": "cvr_g_scene47",
+			"to": "cvr_g_scene48",
+			"kind": "indoor_walk",
+			"weight_m": 2.0,
+			"accessible": true,
+			"bidirectional": false,
+			"yaw_deg": 0.0,
+			"pitch_deg": -10.0,
+			"target_yaw_deg": -95.0
+		},
+		{
+			"from": "cvr_g_scene47",
+			"to": "cvr_g_scene46",
+			"kind": "indoor_walk",
+			"weight_m": 6.8,
+			"accessible": true,
+			"bidirectional": false,
+			"yaw_deg": 95.0,
+			"pitch_deg": -20.0,
+			"target_yaw_deg": 180.0
+		},
+		{
+			"from": "cvr_g_scene48",
+			"to": "cvr_g_scene47",
+			"kind": "indoor_walk",
+			"weight_m": 2.0,
+			"accessible": true,
+			"bidirectional": false,
+			"yaw_deg": 85.0,
+			"pitch_deg": -20.0,
+			"target_yaw_deg": 180.0
+		},
+		{
+			"from": "cvr_g_scene48",
+			"to": "cvr_g_scene49",
+			"kind": "indoor_walk",
+			"weight_m": 2.0,
+			"accessible": true,
+			"bidirectional": false,
+			"yaw_deg": 145.0,
+			"pitch_deg": -10.0,
+			"target_yaw_deg": -30.0
+		},
+		{
+			"from": "cvr_g_scene48",
+			"to": "cvr_g_scene51",
+			"kind": "indoor_walk",
+			"weight_m": 2.1,
+			"accessible": true,
+			"bidirectional": false,
+			"yaw_deg": -145.0,
+			"pitch_deg": -15.0,
+			"target_yaw_deg": -90.0
+		},
+		{
+			"from": "cvr_g_scene49",
+			"to": "cvr_g_scene50",
+			"kind": "indoor_walk",
+			"weight_m": 2.0,
+			"accessible": true,
+			"bidirectional": false,
+			"yaw_deg": 0.0,
+			"pitch_deg": -10.0,
+			"target_yaw_deg": -85.0
+		},
+		{
+			"from": "cvr_g_scene49",
+			"to": "cvr_g_scene51",
+			"kind": "indoor_walk",
+			"weight_m": 2.7,
+			"accessible": true,
+			"bidirectional": false,
+			"yaw_deg": 90.0,
+			"pitch_deg": -10.0,
+			"target_yaw_deg": -90.0
+		},
+		{
+			"from": "cvr_g_scene49",
+			"to": "cvr_g_scene48",
+			"kind": "indoor_walk",
+			"weight_m": 2.0,
+			"accessible": true,
+			"bidirectional": false,
+			"yaw_deg": 150.0,
+			"pitch_deg": -10.0,
+			"target_yaw_deg": -35.0
+		},
+		{
+			"from": "cvr_g_scene50",
+			"to": "cvr_g_scene49",
+			"kind": "indoor_walk",
+			"weight_m": 2.0,
+			"accessible": true,
+			"bidirectional": false,
+			"yaw_deg": 95.0,
+			"pitch_deg": -10.0,
+			"target_yaw_deg": 180.0
+		},
+		{
+			"from": "cvr_g_scene51",
+			"to": "cvr_g_scene52",
+			"kind": "indoor_walk",
+			"weight_m": 2.0,
+			"accessible": true,
+			"bidirectional": false,
+			"yaw_deg": -90.0,
+			"pitch_deg": -10.0,
+			"target_yaw_deg": -5.0
+		},
+		{
+			"from": "cvr_g_scene51",
+			"to": "cvr_g_scene48",
+			"kind": "indoor_walk",
+			"weight_m": 2.1,
+			"accessible": true,
+			"bidirectional": false,
+			"yaw_deg": 90.0,
+			"pitch_deg": -10.0,
+			"target_yaw_deg": 35.0
+		},
+		{
+			"from": "cvr_g_scene52",
+			"to": "cvr_g_scene53",
+			"kind": "indoor_walk",
+			"weight_m": 2.0,
+			"accessible": true,
+			"bidirectional": false,
+			"yaw_deg": -5.0,
+			"pitch_deg": -10.0,
+			"target_yaw_deg": 0.0
+		},
+		{
+			"from": "cvr_g_scene52",
+			"to": "cvr_g_scene51",
+			"kind": "indoor_walk",
+			"weight_m": 2.0,
+			"accessible": true,
+			"bidirectional": false,
+			"yaw_deg": 175.0,
+			"pitch_deg": -10.0,
+			"target_yaw_deg": 90.0
+		},
+		{
+			"from": "cvr_g_scene53",
+			"to": "cvr_g_scene52",
+			"kind": "indoor_walk",
+			"weight_m": 2.0,
+			"accessible": true,
+			"bidirectional": false,
+			"yaw_deg": 180.0,
+			"pitch_deg": -10.0,
+			"target_yaw_deg": 175.0
+		},
+		{
+			"from": "cvr_g_scene54",
+			"to": "cvr_g_scene3",
+			"kind": "indoor_walk",
+			"weight_m": 4.0,
+			"accessible": true,
+			"bidirectional": false,
+			"yaw_deg": -60.0,
+			"pitch_deg": -10.0,
+			"target_yaw_deg": 95.0
+		},
+		{
+			"from": "cvr_g_scene54",
+			"to": "cvr_g_scene46",
+			"kind": "indoor_walk",
+			"weight_m": 3.6,
+			"accessible": true,
+			"bidirectional": false,
+			"yaw_deg": 170.0,
+			"pitch_deg": -10.0,
+			"target_yaw_deg": -85.0
+		},
+		{
+			"from": "cvr_g_scene54",
+			"to": "cvr_g_scene45",
+			"kind": "indoor_walk",
+			"weight_m": 9.3,
+			"accessible": true,
+			"bidirectional": false,
+			"yaw_deg": 200.0,
+			"pitch_deg": -10.0,
+			"target_yaw_deg": 180.0
+		},
+		{
+			"from": "cvr_g_scene54",
+			"to": "cvr_g_scene4",
+			"kind": "indoor_walk",
+			"weight_m": 10.7,
+			"accessible": true,
+			"bidirectional": false,
+			"yaw_deg": 120.0,
+			"pitch_deg": -10.0,
+			"target_yaw_deg": 10.0
+		},
+		{
+			"from": "cvr_g_scene55",
+			"to": "cvr_g_scene9",
+			"kind": "indoor_walk",
+			"weight_m": 2.8,
+			"accessible": true,
+			"bidirectional": false,
+			"yaw_deg": 2.0,
+			"pitch_deg": -15.0,
+			"target_yaw_deg": 0.0
+		},
+		{
+			"from": "cvr_g_scene55",
+			"to": "cvr_g_scene6",
+			"kind": "indoor_walk",
+			"weight_m": 5.2,
+			"accessible": true,
+			"bidirectional": false,
+			"yaw_deg": 180.0,
+			"pitch_deg": -15.0,
+			"target_yaw_deg": -175.0
+		},
+		{
+			"from": "cvr_g_scene55",
+			"to": "cvr_g_scene7",
+			"kind": "indoor_walk",
+			"weight_m": 3.6,
+			"accessible": true,
+			"bidirectional": false,
+			"yaw_deg": -100.0,
+			"pitch_deg": -15.0,
+			"target_yaw_deg": 90.0
+		},
+		{
+			"from": "cvr_g_scene46",
+			"to": "cvr_f1_stair",
+			"kind": "stair",
+			"weight_m": 9.0,
+			"accessible": false,
+			"bidirectional": true,
+			"instruction": "Take stairs up to 1st Floor"
+		},
+		{
+			"from": "cvr_f1_stair",
+			"to": "cvr_f2_stair",
+			"kind": "stair",
+			"weight_m": 9.0,
+			"accessible": false,
+			"bidirectional": true,
+			"instruction": "Take stairs up to 2nd Floor"
+		},
+		{
+			"from": "cvr_g_scene45",
+			"to": "cvr_f1_lift",
+			"kind": "elevator",
+			"weight_m": 5.0,
+			"accessible": true,
+			"bidirectional": true,
+			"instruction": "Take Lift A to 1st Floor"
+		},
+		{
+			"from": "cvr_f1_lift",
+			"to": "cvr_f2_lift",
+			"kind": "elevator",
+			"weight_m": 5.0,
+			"accessible": true,
+			"bidirectional": true,
+			"instruction": "Take Lift A to 2nd Floor"
+		},
+		{
+			"from": "cvr_f1_stair",
+			"to": "cvr_f1_hall",
+			"kind": "indoor_walk",
+			"accessible": true,
+			"bidirectional": true
+		},
+		{
+			"from": "cvr_f1_lift",
+			"to": "cvr_f1_hall",
+			"kind": "indoor_walk",
+			"accessible": true,
+			"bidirectional": true
+		},
+		{
+			"from": "cvr_f1_hall",
+			"to": "cvr_f1_101",
+			"kind": "indoor_walk",
+			"accessible": true,
+			"bidirectional": true,
+			"instruction": "West wing: Room 101 Lecture Hall"
+		},
+		{
+			"from": "cvr_f2_stair",
+			"to": "cvr_f2_hall",
+			"kind": "indoor_walk",
+			"accessible": true,
+			"bidirectional": true
+		},
+		{
+			"from": "cvr_f2_lift",
+			"to": "cvr_f2_hall",
+			"kind": "indoor_walk",
+			"accessible": true,
+			"bidirectional": true
+		},
+		{
+			"from": "cvr_f2_hall",
+			"to": "cvr_f2_204",
+			"kind": "indoor_walk",
+			"accessible": true,
+			"bidirectional": true,
+			"instruction": "West wing: Room 204 AI & AR Lab"
+		}
+	]
+}
